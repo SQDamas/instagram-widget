@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T22:27:47Z",
+ "actualizado": "2026-12-28T23:28:18Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -7,7 +7,7 @@
    "usuario": "trufatraduce",
    "seguidores": 86,
    "ganados": {
-    "hoy": null,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -17,14 +17,14 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 118,
+    "visualizaciones": 123,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 107,
-    "visionado_ms": 7293,
+    "alcance": 113,
+    "visionado_ms": 7456,
     "comparacion": {
      "modo": "total",
-     "veces": 0.1,
+     "veces": 0.11,
      "habitual": 1142,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     1142,
     152,
     139,
-    118
+    123
    ],
-   "leido": "2026-12-28T22:27:47Z"
+   "leido": "2026-12-28T23:28:18Z"
   },
   {
    "clave": "argos",
@@ -50,7 +50,7 @@
    "usuario": "elultimoojodeargos",
    "seguidores": 94,
    "ganados": {
-    "hoy": null,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 13,
+    "likes": 20,
     "comentarios": 0,
-    "visualizaciones": 254,
+    "visualizaciones": 354,
     "compartidos": 1,
-    "guardados": 6,
-    "alcance": 181,
-    "visionado_ms": 24316,
+    "guardados": 10,
+    "alcance": 280,
+    "visionado_ms": 25113,
     "comparacion": {
      "modo": "total",
-     "veces": 0.8,
+     "veces": 1.11,
      "habitual": 319,
      "videos": 9
     }
@@ -77,15 +77,15 @@
     315,
     129,
     309,
-    1929,
+    1930,
     1397,
     625,
     48,
     1364,
     128,
-    254
+    354
    ],
-   "leido": "2026-12-28T22:27:47Z"
+   "leido": "2026-12-28T23:28:18Z"
   },
   {
    "clave": "nieve",
@@ -93,7 +93,7 @@
    "usuario": "lanievedeomaha",
    "seguidores": 8,
    "ganados": {
-    "hoy": null,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -103,19 +103,19 @@
     "fecha": "2026-12-28T17:09:19Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 6,
+    "visualizaciones": 7,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 6,
-    "visionado_ms": 29196,
+    "alcance": 7,
+    "visionado_ms": 26045,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
-    6
+    7
    ],
-   "leido": "2026-12-28T22:27:47Z"
+   "leido": "2026-12-28T23:28:18Z"
   },
   {
    "clave": "pachangol",
@@ -123,7 +123,7 @@
    "usuario": "pachangol",
    "seguidores": 135,
    "ganados": {
-    "hoy": null,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -133,14 +133,14 @@
     "fecha": "2026-12-28T19:42:20Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 9,
+    "visualizaciones": 10,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 5,
-    "visionado_ms": 5908,
+    "alcance": 7,
+    "visionado_ms": 4635,
     "comparacion": {
      "modo": "total",
-     "veces": 0.09,
+     "veces": 0.1,
      "habitual": 96,
      "videos": 9
     }
@@ -156,9 +156,9 @@
     18,
     118,
     13,
-    9
+    10
    ],
-   "leido": "2026-12-28T22:27:47Z"
+   "leido": "2026-12-28T23:28:18Z"
   }
  ]
 }
