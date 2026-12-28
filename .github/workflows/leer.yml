@@ -1,0 +1,40 @@
+name: Leer Instagram
+
+# Cada hora lee las cuatro cuentas (leer.py) y guarda datos.json, que es lo que lee el widget.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leer
+  cancel-in-progress: false
+
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Leer
+        env:
+          TOKEN_TRUFA: ${{ secrets.TOKEN_TRUFA }}
+          TOKEN_ARGOS: ${{ secrets.TOKEN_ARGOS }}
+          TOKEN_NIEVE: ${{ secrets.TOKEN_NIEVE }}
+          TOKEN_PACHANGOL: ${{ secrets.TOKEN_PACHANGOL }}
+        run: python3 leer.py
+      - name: Guardar
+        run: |
+          [ -f datos.json ] || exit 0
+          git config user.name "widget-bot"
+          git config user.email "widget-bot@users.noreply.github.com"
+          git add datos.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Datos de Instagram"
+          git pull --rebase -q origin main
+          git push -q
