@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:27:37Z",
+ "actualizado": "2026-12-28T22:27:47Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,11 +17,11 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 114,
+    "visualizaciones": 118,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 105,
-    "visionado_ms": 7344,
+    "alcance": 107,
+    "visionado_ms": 7293,
     "comparacion": {
      "modo": "total",
      "veces": 0.1,
@@ -40,15 +40,15 @@
     1142,
     152,
     139,
-    114
+    118
    ],
-   "leido": "2026-12-28T21:27:37Z"
+   "leido": "2026-12-28T22:27:47Z"
   },
   {
    "clave": "argos",
    "nombre": "Argos",
    "usuario": "elultimoojodeargos",
-   "seguidores": 93,
+   "seguidores": 94,
    "ganados": {
     "hoy": null,
     "semana": null
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 5,
+    "likes": 13,
     "comentarios": 0,
-    "visualizaciones": 91,
+    "visualizaciones": 254,
     "compartidos": 1,
-    "guardados": 3,
-    "alcance": 37,
-    "visionado_ms": 23701,
+    "guardados": 6,
+    "alcance": 181,
+    "visionado_ms": 24316,
     "comparacion": {
      "modo": "total",
-     "veces": 0.29,
+     "veces": 0.8,
      "habitual": 319,
      "videos": 9
     }
@@ -76,16 +76,16 @@
     319,
     315,
     129,
-    308,
-    1927,
-    1394,
-    624,
-    47,
-    1362,
-    127,
-    91
+    309,
+    1929,
+    1397,
+    625,
+    48,
+    1364,
+    128,
+    254
    ],
-   "leido": "2026-12-28T21:27:37Z"
+   "leido": "2026-12-28T22:27:47Z"
   },
   {
    "clave": "nieve",
@@ -115,7 +115,7 @@
     125,
     6
    ],
-   "leido": "2026-12-28T21:27:37Z"
+   "leido": "2026-12-28T22:27:47Z"
   },
   {
    "clave": "pachangol",
@@ -133,14 +133,14 @@
     "fecha": "2026-12-28T19:42:20Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 6,
+    "visualizaciones": 9,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 1,
-    "visionado_ms": 7220,
+    "alcance": 5,
+    "visionado_ms": 5908,
     "comparacion": {
      "modo": "total",
-     "veces": 0.06,
+     "veces": 0.09,
      "habitual": 96,
      "videos": 9
     }
@@ -156,9 +156,9 @@
     18,
     118,
     13,
-    6
+    9
    ],
-   "leido": "2026-12-28T21:27:37Z"
+   "leido": "2026-12-28T22:27:47Z"
   }
  ]
 }
