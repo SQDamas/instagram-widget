@@ -1,0 +1,120 @@
+{
+ "actualizado": "2026-12-28T12:47:18Z",
+ "cuentas": [
+  {
+   "clave": "trufa",
+   "nombre": "Trufa",
+   "usuario": "trufatraduce",
+   "seguidores": 87,
+   "ganados": {
+    "hoy": null,
+    "semana": null
+   },
+   "falta": null,
+   "video": {
+    "titulo": "¿El san bernardo con un barrilito de licor al cuello? Es una leyenda.",
+    "enlace": "https://www.instagram.com/reel/DhdjNbYT1ob/",
+    "fecha": "2026-12-27T18:17:01Z",
+    "likes": 2,
+    "comentarios": 2,
+    "visualizaciones": 137,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 117,
+    "visionado_ms": 6100,
+    "comparacion": {
+     "modo": "total",
+     "veces": 0.12,
+     "habitual": 1142,
+     "videos": 9
+    }
+   },
+   "leido": "2026-12-28T12:47:18Z"
+  },
+  {
+   "clave": "argos",
+   "nombre": "Argos",
+   "usuario": "elultimoojodeargos",
+   "seguidores": 91,
+   "ganados": {
+    "hoy": null,
+    "semana": null
+   },
+   "falta": null,
+   "video": {
+    "titulo": "Intenta no pensar en nada durante cinco segundos. Después, mira qué ha pasado.",
+    "enlace": "https://www.instagram.com/reel/DhdpkboJZqB/",
+    "fecha": "2026-12-27T19:12:47Z",
+    "likes": 1,
+    "comentarios": 0,
+    "visualizaciones": 127,
+    "compartidos": 0,
+    "guardados": 1,
+    "alcance": 106,
+    "visionado_ms": 21814,
+    "comparacion": {
+     "modo": "total",
+     "veces": 0.4,
+     "habitual": 315,
+     "videos": 9
+    }
+   },
+   "leido": "2026-12-28T12:47:18Z"
+  },
+  {
+   "clave": "nieve",
+   "nombre": "Nieve de Omaha",
+   "usuario": "lanievedeomaha",
+   "seguidores": 8,
+   "ganados": {
+    "hoy": null,
+    "semana": null
+   },
+   "falta": null,
+   "video": {
+    "titulo": "Misma fecha final, dos momentos de entrada. Ana: 1.000 × 1,05²⁰ ≈ 2.653 €. Leo: 1.000 × 1,",
+    "enlace": "https://www.instagram.com/reel/DhdbWH9v2gc/",
+    "fecha": "2026-12-27T17:08:43Z",
+    "likes": 0,
+    "comentarios": 0,
+    "visualizaciones": 124,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 113,
+    "visionado_ms": 20478,
+    "comparacion": null
+   },
+   "leido": "2026-12-28T12:47:18Z"
+  },
+  {
+   "clave": "pachangol",
+   "nombre": "Pachangol",
+   "usuario": "pachangol",
+   "seguidores": 134,
+   "ganados": {
+    "hoy": null,
+    "semana": null
+   },
+   "falta": null,
+   "video": {
+    "titulo": "Domingo, partidillo con los cuñados. Tobillo. Tres semanas fuera.",
+    "enlace": "https://www.instagram.com/reel/Dhds9fqhRLf/",
+    "fecha": "2026-12-27T19:42:04Z",
+    "likes": 0,
+    "comentarios": 0,
+    "visualizaciones": 12,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 9,
+    "visionado_ms": 3728,
+    "comparacion": {
+     "modo": "total",
+     "veces": 0.24,
+     "habitual": 51,
+     "videos": 9
+    }
+   },
+   "leido": "2026-12-28T12:47:18Z"
+  }
+ ]
+}
