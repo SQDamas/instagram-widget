@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:27:44Z",
+ "actualizado": "2026-12-28T20:27:16Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Llegas a casa y el cojín está destrozado? Tu perro no lo ha hecho para vengarse de ti.",
     "enlace": "https://www.instagram.com/reel/DhgIOfNpExz/",
     "fecha": "2026-12-28T18:18:52Z",
-    "likes": 1,
+    "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 107,
+    "visualizaciones": 111,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 95,
-    "visionado_ms": 7840,
+    "alcance": 103,
+    "visionado_ms": 7407,
     "comparacion": {
      "modo": "total",
-     "veces": 0.09,
+     "veces": 0.1,
      "habitual": 1142,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     1142,
     152,
     139,
-    107
+    111
    ],
-   "leido": "2026-12-28T19:27:44Z"
+   "leido": "2026-12-28T20:27:16Z"
   },
   {
    "clave": "argos",
@@ -60,14 +60,14 @@
     "fecha": "2026-12-28T19:13:41Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 19,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 1,
+    "alcance": 5,
+    "visionado_ms": 23065,
     "comparacion": {
      "modo": "total",
-     "veces": 0.0,
+     "veces": 0.06,
      "habitual": 319,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     47,
     1362,
     127,
-    0
+    19
    ],
-   "leido": "2026-12-28T19:27:44Z"
+   "leido": "2026-12-28T20:27:16Z"
   },
   {
    "clave": "nieve",
@@ -103,19 +103,19 @@
     "fecha": "2026-12-28T17:09:19Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 4,
+    "visualizaciones": 5,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 4,
-    "visionado_ms": 31732,
+    "alcance": 5,
+    "visionado_ms": 34929,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
-    4
+    5
    ],
-   "leido": "2026-12-28T19:27:44Z"
+   "leido": "2026-12-28T20:27:16Z"
   },
   {
    "clave": "pachangol",
@@ -128,25 +128,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Domingo, partidillo con los cuñados. Tobillo. Tres semanas fuera.",
-    "enlace": "https://www.instagram.com/reel/Dhds9fqhRLf/",
-    "fecha": "2026-12-27T19:42:04Z",
+    "titulo": "Doble check. Leído a las nueve. Y ni un «voy» ni un «no puedo».",
+    "enlace": "https://www.instagram.com/reel/DhgRyTXyeep/",
+    "fecha": "2026-12-28T19:42:20Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 13,
+    "visualizaciones": 0,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 10,
-    "visionado_ms": 3600,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "total",
-     "veces": 0.25,
-     "habitual": 51,
+     "veces": 0.0,
+     "habitual": 96,
      "videos": 9
     }
    },
    "ultimos": [
-    51,
     23,
     124,
     28,
@@ -156,9 +155,10 @@
     39,
     18,
     118,
-    13
+    13,
+    0
    ],
-   "leido": "2026-12-28T19:27:44Z"
+   "leido": "2026-12-28T20:27:16Z"
   }
  ]
 }
