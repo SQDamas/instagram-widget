@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-28T15:27:19Z",
+ "actualizado": "2026-12-28T16:28:25Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 87,
+   "seguidores": 86,
    "ganados": {
     "hoy": null,
     "semana": null
@@ -42,7 +42,7 @@
     152,
     137
    ],
-   "leido": "2026-12-28T15:27:19Z"
+   "leido": "2026-12-28T16:28:25Z"
   },
   {
    "clave": "argos",
@@ -79,13 +79,13 @@
     129,
     308,
     1922,
-    1393,
+    1394,
     624,
     47,
     1362,
     127
    ],
-   "leido": "2026-12-28T15:27:19Z"
+   "leido": "2026-12-28T16:28:25Z"
   },
   {
    "clave": "nieve",
@@ -114,7 +114,7 @@
     121,
     124
    ],
-   "leido": "2026-12-28T15:27:19Z"
+   "leido": "2026-12-28T16:28:25Z"
   },
   {
    "clave": "pachangol",
@@ -157,7 +157,7 @@
     118,
     13
    ],
-   "leido": "2026-12-28T15:27:19Z"
+   "leido": "2026-12-28T16:28:25Z"
   }
  ]
 }
