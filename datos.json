@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:29:12Z",
+ "actualizado": "2026-12-28T15:27:19Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -42,7 +42,7 @@
     152,
     137
    ],
-   "leido": "2026-12-28T14:29:12Z"
+   "leido": "2026-12-28T15:27:19Z"
   },
   {
    "clave": "argos",
@@ -85,7 +85,7 @@
     1362,
     127
    ],
-   "leido": "2026-12-28T14:29:12Z"
+   "leido": "2026-12-28T15:27:19Z"
   },
   {
    "clave": "nieve",
@@ -114,7 +114,7 @@
     121,
     124
    ],
-   "leido": "2026-12-28T14:29:12Z"
+   "leido": "2026-12-28T15:27:19Z"
   },
   {
    "clave": "pachangol",
@@ -135,8 +135,8 @@
     "visualizaciones": 13,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 9,
-    "visionado_ms": 3728,
+    "alcance": 10,
+    "visionado_ms": 3600,
     "comparacion": {
      "modo": "total",
      "veces": 0.25,
@@ -157,7 +157,7 @@
     118,
     13
    ],
-   "leido": "2026-12-28T14:29:12Z"
+   "leido": "2026-12-28T15:27:19Z"
   }
  ]
 }
