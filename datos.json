@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:30:24Z",
+ "actualizado": "2026-12-28T19:27:44Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Llegas a casa y el cojín está destrozado? Tu perro no lo ha hecho para vengarse de ti.",
     "enlace": "https://www.instagram.com/reel/DhgIOfNpExz/",
     "fecha": "2026-12-28T18:18:52Z",
-    "likes": 0,
+    "likes": 1,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 107,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "alcance": 95,
+    "visionado_ms": 7840,
     "comparacion": {
      "modo": "total",
-     "veces": 0.0,
+     "veces": 0.09,
      "habitual": 1142,
      "videos": 9
     }
@@ -39,10 +39,10 @@
     1180,
     1142,
     152,
-    137,
-    0
+    139,
+    107
    ],
-   "leido": "2026-12-28T18:30:24Z"
+   "leido": "2026-12-28T19:27:44Z"
   },
   {
    "clave": "argos",
@@ -55,37 +55,37 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Intenta no pensar en nada durante cinco segundos. Después, mira qué ha pasado.",
-    "enlace": "https://www.instagram.com/reel/DhdpkboJZqB/",
-    "fecha": "2026-12-27T19:12:47Z",
-    "likes": 1,
+    "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
+    "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
+    "fecha": "2026-12-28T19:13:41Z",
+    "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 127,
+    "visualizaciones": 0,
     "compartidos": 0,
-    "guardados": 1,
-    "alcance": 107,
-    "visionado_ms": 21814,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "total",
-     "veces": 0.4,
-     "habitual": 315,
+     "veces": 0.0,
+     "habitual": 319,
      "videos": 9
     }
    },
    "ultimos": [
-    151,
     319,
     315,
     129,
     308,
-    1926,
+    1927,
     1394,
     624,
     47,
     1362,
-    127
+    127,
+    0
    ],
-   "leido": "2026-12-28T18:30:24Z"
+   "leido": "2026-12-28T19:27:44Z"
   },
   {
    "clave": "nieve",
@@ -103,19 +103,19 @@
     "fecha": "2026-12-28T17:09:19Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 3,
+    "visualizaciones": 4,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 3,
-    "visionado_ms": 42079,
+    "alcance": 4,
+    "visionado_ms": 31732,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
-    3
+    4
    ],
-   "leido": "2026-12-28T18:30:24Z"
+   "leido": "2026-12-28T19:27:44Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +158,7 @@
     118,
     13
    ],
-   "leido": "2026-12-28T18:30:24Z"
+   "leido": "2026-12-28T19:27:44Z"
   }
  ]
 }
