@@ -1,6 +1,13 @@
 # Datos de Instagram para el widget
 
-Cada hora, el flujo **Leer Instagram** lee cuatro cuentas (Trufa, Argos, Nieve de Omaha y Pachangol) y guarda en [`datos.json`](datos.json) los seguidores y las visualizaciones y «me gusta» del último vídeo. El widget del iPhone lee ese archivo.
+Cada hora, el flujo **Leer Instagram** lee cuatro cuentas (Trufa, Argos, Nieve de Omaha y Pachangol) y guarda en [`datos.json`](datos.json) los datos que lee el widget del iPhone:
+
+- **Seguidores** y los ganados hoy y en 7 días.
+- **Último vídeo:** visualizaciones, «me gusta», comentarios, compartidos, guardados, alcance y tiempo medio de visionado.
+- **Comparación** (`veces`) con la mediana de los 10 vídeos anteriores. Con `modo: edad` compara a las mismas horas de publicarse; hasta tener 3 vídeos seguidos desde el principio usa `modo: total`, que compara con lo acumulado por los anteriores.
+- **Falta** (`falta`): la hora a la que debía salir un vídeo que 90 minutos después no está. Las horas están en `HORAS`, en `leer.py`; si cambias la de una cuenta, cámbiala también ahí.
+
+`historial.json` guarda las lecturas anteriores, de las que salen los seguidores ganados y la comparación.
 
 El repositorio es público para que el widget pueda leerlo sin contraseña. Los tokens son secretos de GitHub y solo sirven para leer.
 
