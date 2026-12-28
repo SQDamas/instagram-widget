@@ -63,6 +63,7 @@ class Pruebas(unittest.TestCase):
         self.assertEqual((v['titulo'], v['visualizaciones'], v['alcance'], v['compartidos'], v['fecha']),
                          ('Hola', 50, None, 50, '2026-12-27T18:00:00Z'))
         self.assertEqual(v['comparacion'], {'modo': 'total', 'veces': 0.5, 'habitual': 100, 'videos': 6})
+        self.assertEqual(d['ultimos'], [100] * 7 + [50])
         self.assertEqual((avisos, d['falta']), ([], None))
         self.assertEqual(len(hist['videos']['27']), 2)
         self.assertEqual(len(hist['videos']['20']), 1)

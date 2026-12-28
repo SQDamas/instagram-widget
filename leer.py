@@ -172,6 +172,8 @@ def leer(clave, usuario, token, hist, ahora):
                     video[nombre] = None
         video['comparacion'] = comparar(ultimo['horas'], ultimo['vistas'], [{'muestras': muestras[v['id']]} for v in videos[1:]])
         datos['video'] = video
+    # visualizaciones de los últimos vídeos, del más antiguo al último
+    datos['ultimos'] = [muestras[v['id']][-1][1] for v in reversed(videos) if muestras[v['id']]]
     return datos, avisos
 
 
@@ -205,7 +207,7 @@ def main():
         except (Fallo, KeyError) as e:
             print(f'::warning::{nombre}: {e}')
             viejo = antes.get(clave, {})
-            cuenta.update({k: viejo.get(k) for k in ('seguidores', 'ganados', 'falta', 'video', 'leido')})
+            cuenta.update({k: viejo.get(k) for k in ('seguidores', 'ganados', 'falta', 'video', 'ultimos', 'leido')})
         cuentas.append(cuenta)
     if not bien:
         sys.exit('No se pudo leer ninguna cuenta: los datos quedan como estaban.')
