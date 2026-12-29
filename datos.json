@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:27:11Z",
+ "actualizado": "2026-12-29T14:27:52Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -42,7 +42,7 @@
     140,
     134
    ],
-   "leido": "2026-12-29T13:27:11Z"
+   "leido": "2026-12-29T14:27:52Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 56,
+    "likes": 57,
     "comentarios": 0,
-    "visualizaciones": 1226,
+    "visualizaciones": 1232,
     "compartidos": 10,
     "guardados": 22,
-    "alcance": 1070,
-    "visionado_ms": 24422,
+    "alcance": 1073,
+    "visionado_ms": 24429,
     "comparacion": {
      "modo": "total",
-     "veces": 3.84,
+     "veces": 3.86,
      "habitual": 319,
      "videos": 9
     }
@@ -77,23 +77,23 @@
     315,
     129,
     309,
-    1932,
+    1933,
     1397,
     625,
     49,
     1366,
-    128,
-    1226
+    129,
+    1232
    ],
-   "leido": "2026-12-29T13:27:11Z"
+   "leido": "2026-12-29T14:27:52Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 9,
+   "seguidores": 8,
    "ganados": {
-    "hoy": 1,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -115,7 +115,7 @@
     125,
     15
    ],
-   "leido": "2026-12-29T13:27:11Z"
+   "leido": "2026-12-29T14:27:52Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +158,7 @@
     13,
     11
    ],
-   "leido": "2026-12-29T13:27:11Z"
+   "leido": "2026-12-29T14:27:52Z"
   }
  ]
 }
