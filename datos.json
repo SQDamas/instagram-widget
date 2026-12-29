@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:32:14Z",
+ "actualizado": "2026-12-29T19:27:26Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Nariz seca, perro enfermo? No funciona así.",
     "enlace": "https://www.instagram.com/reel/DhitBEmhG95/",
     "fecha": "2026-12-29T18:18:45Z",
-    "likes": 1,
+    "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 1,
+    "visualizaciones": 122,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 2,
+    "alcance": 101,
+    "visionado_ms": 9858,
     "comparacion": {
      "modo": "total",
-     "veces": 0.0,
+     "veces": 0.43,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    1
+    122
    ],
-   "leido": "2026-12-29T18:32:14Z"
+   "leido": "2026-12-29T19:27:26Z"
   },
   {
    "clave": "argos",
@@ -55,25 +55,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
-    "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
-    "fecha": "2026-12-28T19:13:41Z",
-    "likes": 57,
+    "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
+    "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
+    "fecha": "2026-12-29T19:14:35Z",
+    "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 1240,
-    "compartidos": 10,
-    "guardados": 22,
-    "alcance": 1082,
-    "visionado_ms": 24444,
+    "visualizaciones": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "total",
-     "veces": 3.89,
-     "habitual": 319,
+     "veces": 0.0,
+     "habitual": 315,
      "videos": 9
     }
    },
    "ultimos": [
-    319,
     315,
     129,
     309,
@@ -83,9 +82,10 @@
     49,
     1366,
     129,
-    1240
+    1240,
+    0
    ],
-   "leido": "2026-12-29T18:32:14Z"
+   "leido": "2026-12-29T19:27:26Z"
   },
   {
    "clave": "nieve",
@@ -103,20 +103,20 @@
     "fecha": "2026-12-29T17:09:54Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 24,
+    "visualizaciones": 26,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 7,
-    "visionado_ms": 15247,
+    "alcance": 20,
+    "visionado_ms": 13304,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
     17,
-    24
+    26
    ],
-   "leido": "2026-12-29T18:32:14Z"
+   "leido": "2026-12-29T19:27:26Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     13,
     12
    ],
-   "leido": "2026-12-29T18:32:14Z"
+   "leido": "2026-12-29T19:27:26Z"
   }
  ]
 }
