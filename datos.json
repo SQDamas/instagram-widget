@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:27:40Z",
+ "actualizado": "2026-12-29T22:27:17Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 7,
     "comentarios": 0,
-    "visualizaciones": 135,
+    "visualizaciones": 138,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 120,
-    "visionado_ms": 9766,
+    "alcance": 123,
+    "visionado_ms": 9570,
     "comparacion": {
      "modo": "total",
-     "veces": 0.47,
+     "veces": 0.48,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    135
+    138
    ],
-   "leido": "2026-12-29T21:27:40Z"
+   "leido": "2026-12-29T22:27:17Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 3,
+    "likes": 5,
     "comentarios": 1,
-    "visualizaciones": 171,
+    "visualizaciones": 206,
     "compartidos": 3,
-    "guardados": 2,
-    "alcance": 129,
-    "visionado_ms": 26291,
+    "guardados": 4,
+    "alcance": 162,
+    "visionado_ms": 24943,
     "comparacion": {
      "modo": "total",
-     "veces": 0.54,
+     "veces": 0.65,
      "habitual": 315,
      "videos": 9
     }
@@ -82,10 +82,10 @@
     49,
     1366,
     129,
-    1241,
-    171
+    1242,
+    206
    ],
-   "leido": "2026-12-29T21:27:40Z"
+   "leido": "2026-12-29T22:27:17Z"
   },
   {
    "clave": "nieve",
@@ -103,20 +103,20 @@
     "fecha": "2026-12-29T17:09:54Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 33,
+    "visualizaciones": 104,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 26,
-    "visionado_ms": 18651,
+    "alcance": 71,
+    "visionado_ms": 19514,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
     17,
-    33
+    104
    ],
-   "leido": "2026-12-29T21:27:40Z"
+   "leido": "2026-12-29T22:27:17Z"
   },
   {
    "clave": "pachangol",
@@ -134,14 +134,14 @@
     "fecha": "2026-12-29T19:41:38Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 3,
+    "visualizaciones": 6,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 2,
-    "visionado_ms": 936,
+    "alcance": 5,
+    "visionado_ms": 1596,
     "comparacion": {
      "modo": "total",
-     "veces": 0.03,
+     "veces": 0.06,
      "habitual": 96,
      "videos": 9
     }
@@ -157,9 +157,9 @@
     121,
     13,
     12,
-    3
+    6
    ],
-   "leido": "2026-12-29T21:27:40Z"
+   "leido": "2026-12-29T22:27:17Z"
   }
  ]
 }
