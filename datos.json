@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:27:26Z",
+ "actualizado": "2026-12-29T20:27:21Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 122,
+    "visualizaciones": 130,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 101,
-    "visionado_ms": 9858,
+    "alcance": 114,
+    "visionado_ms": 9449,
     "comparacion": {
      "modo": "total",
-     "veces": 0.43,
+     "veces": 0.45,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    122
+    130
    ],
-   "leido": "2026-12-29T19:27:26Z"
+   "leido": "2026-12-29T20:27:21Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 0,
-    "comentarios": 0,
-    "visualizaciones": 0,
+    "likes": 3,
+    "comentarios": 1,
+    "visualizaciones": 117,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 1,
+    "alcance": 51,
+    "visionado_ms": 16949,
     "comparacion": {
      "modo": "total",
-     "veces": 0.0,
+     "veces": 0.37,
      "habitual": 315,
      "videos": 9
     }
@@ -82,10 +82,10 @@
     49,
     1366,
     129,
-    1240,
-    0
+    1241,
+    117
    ],
-   "leido": "2026-12-29T19:27:26Z"
+   "leido": "2026-12-29T20:27:21Z"
   },
   {
    "clave": "nieve",
@@ -103,20 +103,20 @@
     "fecha": "2026-12-29T17:09:54Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 26,
+    "visualizaciones": 29,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 20,
-    "visionado_ms": 13304,
+    "alcance": 24,
+    "visionado_ms": 15851,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
     17,
-    26
+    29
    ],
-   "leido": "2026-12-29T19:27:26Z"
+   "leido": "2026-12-29T20:27:21Z"
   },
   {
    "clave": "pachangol",
@@ -129,25 +129,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Doble check. Leído a las nueve. Y ni un «voy» ni un «no puedo».",
-    "enlace": "https://www.instagram.com/reel/DhgRyTXyeep/",
-    "fecha": "2026-12-28T19:42:20Z",
+    "titulo": "¿Cuántos goles metiste esta temporada? Tú no te acuerdas. Pachangol, sí.",
+    "enlace": "https://www.instagram.com/reel/Dhi2gFzqxOb/",
+    "fecha": "2026-12-29T19:41:38Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 12,
+    "visualizaciones": 1,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 9,
-    "visionado_ms": 3908,
+    "alcance": 1,
+    "visionado_ms": 1026,
     "comparacion": {
      "modo": "total",
-     "veces": 0.12,
+     "veces": 0.01,
      "habitual": 96,
      "videos": 9
     }
    },
    "ultimos": [
-    23,
     124,
     28,
     116,
@@ -157,9 +156,10 @@
     18,
     121,
     13,
-    12
+    12,
+    1
    ],
-   "leido": "2026-12-29T19:27:26Z"
+   "leido": "2026-12-29T20:27:21Z"
   }
  ]
 }
