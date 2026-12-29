@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T06:36:29Z",
+ "actualizado": "2026-12-29T07:29:15Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,11 +17,11 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 128,
+    "visualizaciones": 130,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 117,
-    "visionado_ms": 7294,
+    "alcance": 118,
+    "visionado_ms": 7242,
     "comparacion": {
      "modo": "total",
      "veces": 0.11,
@@ -40,9 +40,9 @@
     1142,
     152,
     140,
-    128
+    130
    ],
-   "leido": "2026-12-29T06:36:29Z"
+   "leido": "2026-12-29T07:29:15Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 53,
+    "likes": 54,
     "comentarios": 0,
-    "visualizaciones": 1180,
+    "visualizaciones": 1200,
     "compartidos": 10,
     "guardados": 22,
-    "alcance": 1023,
-    "visionado_ms": 24581,
+    "alcance": 1048,
+    "visionado_ms": 24612,
     "comparacion": {
      "modo": "total",
-     "veces": 3.7,
+     "veces": 3.76,
      "habitual": 319,
      "videos": 9
     }
@@ -77,15 +77,15 @@
     315,
     129,
     309,
-    1931,
+    1932,
     1397,
     625,
     49,
     1366,
     128,
-    1180
+    1200
    ],
-   "leido": "2026-12-29T06:36:29Z"
+   "leido": "2026-12-29T07:29:15Z"
   },
   {
    "clave": "nieve",
@@ -103,19 +103,19 @@
     "fecha": "2026-12-28T17:09:19Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 11,
+    "visualizaciones": 14,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 10,
-    "visionado_ms": 25045,
+    "alcance": 12,
+    "visionado_ms": 21093,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
-    11
+    14
    ],
-   "leido": "2026-12-29T06:36:29Z"
+   "leido": "2026-12-29T07:29:15Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +158,7 @@
     13,
     11
    ],
-   "leido": "2026-12-29T06:36:29Z"
+   "leido": "2026-12-29T07:29:15Z"
   }
  ]
 }
