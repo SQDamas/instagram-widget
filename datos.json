@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T01:38:35Z",
+ "actualizado": "2026-12-29T02:41:51Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,11 +17,11 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 124,
+    "visualizaciones": 127,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 114,
-    "visionado_ms": 7409,
+    "alcance": 115,
+    "visionado_ms": 7377,
     "comparacion": {
      "modo": "total",
      "veces": 0.11,
@@ -40,9 +40,9 @@
     1142,
     152,
     139,
-    124
+    127
    ],
-   "leido": "2026-12-29T01:38:35Z"
+   "leido": "2026-12-29T02:41:51Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 27,
+    "likes": 33,
     "comentarios": 0,
-    "visualizaciones": 596,
-    "compartidos": 2,
-    "guardados": 13,
-    "alcance": 481,
-    "visionado_ms": 25433,
+    "visualizaciones": 783,
+    "compartidos": 8,
+    "guardados": 14,
+    "alcance": 645,
+    "visionado_ms": 24737,
     "comparacion": {
      "modo": "total",
-     "veces": 1.87,
+     "veces": 2.45,
      "habitual": 319,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     49,
     1366,
     128,
-    596
+    783
    ],
-   "leido": "2026-12-29T01:38:35Z"
+   "leido": "2026-12-29T02:41:51Z"
   },
   {
    "clave": "nieve",
@@ -115,7 +115,7 @@
     125,
     8
    ],
-   "leido": "2026-12-29T01:38:35Z"
+   "leido": "2026-12-29T02:41:51Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +158,7 @@
     13,
     11
    ],
-   "leido": "2026-12-29T01:38:35Z"
+   "leido": "2026-12-29T02:41:51Z"
   }
  ]
 }
