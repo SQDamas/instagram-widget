@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:28:34Z",
+ "actualizado": "2026-12-29T17:26:54Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,11 +17,11 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 136,
+    "visualizaciones": 137,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 125,
-    "visionado_ms": 7574,
+    "alcance": 126,
+    "visionado_ms": 7579,
     "comparacion": {
      "modo": "total",
      "veces": 0.12,
@@ -34,15 +34,15 @@
     1251,
     156,
     286,
-    1275,
+    1276,
     242,
     1180,
     1142,
     152,
     140,
-    136
+    137
    ],
-   "leido": "2026-12-29T16:28:34Z"
+   "leido": "2026-12-29T17:26:54Z"
   },
   {
    "clave": "argos",
@@ -85,7 +85,7 @@
     129,
     1239
    ],
-   "leido": "2026-12-29T16:28:34Z"
+   "leido": "2026-12-29T17:26:54Z"
   },
   {
    "clave": "nieve",
@@ -98,24 +98,25 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Los dos trenes salen a las 17:00. El de 42 € llega a las 19:20 y el de 24 €, a las 20:00. ",
-    "enlace": "https://www.instagram.com/reel/DhgALrvP2Rm/",
-    "fecha": "2026-12-28T17:09:19Z",
+    "titulo": "El 29/12/1989 el Nikkei 225 cerró en 38.915,87 puntos, su récord. Su primer cierre por enc",
+    "enlace": "https://www.instagram.com/reel/DhilC8EyLia/",
+    "fecha": "2026-12-29T17:09:54Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 17,
+    "visualizaciones": 0,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 15,
-    "visionado_ms": 17572,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
-    17
+    17,
+    0
    ],
-   "leido": "2026-12-29T16:28:34Z"
+   "leido": "2026-12-29T17:26:54Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +159,7 @@
     13,
     12
    ],
-   "leido": "2026-12-29T16:28:34Z"
+   "leido": "2026-12-29T17:26:54Z"
   }
  ]
 }
