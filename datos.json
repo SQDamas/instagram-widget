@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-29T03:37:15Z",
+ "actualizado": "2026-12-29T04:38:29Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 88,
+   "seguidores": 89,
    "ganados": {
-    "hoy": 2,
+    "hoy": 3,
     "semana": null
    },
    "falta": null,
@@ -17,11 +17,11 @@
     "fecha": "2026-12-28T18:18:52Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 127,
+    "visualizaciones": 128,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 116,
-    "visionado_ms": 7318,
+    "alcance": 117,
+    "visionado_ms": 7294,
     "comparacion": {
      "modo": "total",
      "veces": 0.11,
@@ -40,9 +40,9 @@
     1142,
     152,
     140,
-    127
+    128
    ],
-   "leido": "2026-12-29T03:37:15Z"
+   "leido": "2026-12-29T04:38:29Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "El lunes quieres que llegue el viernes. Y a la vez, que la vida no pase tan deprisa.",
     "enlace": "https://www.instagram.com/reel/DhgOfJltIXJ/",
     "fecha": "2026-12-28T19:13:41Z",
-    "likes": 35,
+    "likes": 38,
     "comentarios": 0,
-    "visualizaciones": 860,
+    "visualizaciones": 965,
     "compartidos": 8,
-    "guardados": 15,
-    "alcance": 735,
-    "visionado_ms": 24033,
+    "guardados": 16,
+    "alcance": 822,
+    "visionado_ms": 23218,
     "comparacion": {
      "modo": "total",
-     "veces": 2.7,
+     "veces": 3.03,
      "habitual": 319,
      "videos": 9
     }
@@ -77,15 +77,15 @@
     315,
     129,
     309,
-    1930,
+    1931,
     1397,
     625,
     49,
     1366,
     128,
-    860
+    965
    ],
-   "leido": "2026-12-29T03:37:15Z"
+   "leido": "2026-12-29T04:38:29Z"
   },
   {
    "clave": "nieve",
@@ -115,7 +115,7 @@
     125,
     11
    ],
-   "leido": "2026-12-29T03:37:15Z"
+   "leido": "2026-12-29T04:38:29Z"
   },
   {
    "clave": "pachangol",
@@ -158,7 +158,7 @@
     13,
     11
    ],
-   "leido": "2026-12-29T03:37:15Z"
+   "leido": "2026-12-29T04:38:29Z"
   }
  ]
 }
