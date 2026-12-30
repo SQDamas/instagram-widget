@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:29:16Z",
+ "actualizado": "2026-12-30T10:28:32Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,11 +17,11 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 206,
+    "visualizaciones": 207,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 184,
-    "visionado_ms": 8844,
+    "alcance": 186,
+    "visionado_ms": 8772,
     "comparacion": {
      "modo": "total",
      "veces": 0.72,
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    206
+    207
    ],
-   "leido": "2026-12-30T09:29:16Z"
+   "leido": "2026-12-30T10:28:32Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 35,
+    "likes": 37,
     "comentarios": 1,
-    "visualizaciones": 772,
+    "visualizaciones": 871,
     "compartidos": 4,
-    "guardados": 15,
-    "alcance": 613,
-    "visionado_ms": 24659,
+    "guardados": 19,
+    "alcance": 703,
+    "visionado_ms": 25086,
     "comparacion": {
      "modo": "total",
-     "veces": 2.45,
+     "veces": 2.77,
      "habitual": 315,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     1366,
     129,
     1247,
-    772
+    871
    ],
-   "leido": "2026-12-30T09:29:16Z"
+   "leido": "2026-12-30T10:28:32Z"
   },
   {
    "clave": "nieve",
@@ -103,20 +103,20 @@
     "fecha": "2026-12-29T17:09:54Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 118,
+    "visualizaciones": 119,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 111,
-    "visionado_ms": 17627,
+    "alcance": 112,
+    "visionado_ms": 17496,
     "comparacion": null
    },
    "ultimos": [
     121,
     125,
     17,
-    118
+    119
    ],
-   "leido": "2026-12-30T09:29:16Z"
+   "leido": "2026-12-30T10:28:32Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     15
    ],
-   "leido": "2026-12-30T09:29:16Z"
+   "leido": "2026-12-30T10:28:32Z"
   }
  ]
 }
