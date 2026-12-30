@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:33:18Z",
+ "actualizado": "2026-12-30T13:27:50Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -21,7 +21,7 @@
     "compartidos": 0,
     "guardados": 2,
     "alcance": 189,
-    "visionado_ms": 8682,
+    "visionado_ms": 8666,
     "comparacion": {
      "modo": "total",
      "veces": 0.74,
@@ -42,7 +42,7 @@
     138,
     213
    ],
-   "leido": "2026-12-30T12:33:18Z"
+   "leido": "2026-12-30T13:27:50Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 42,
+    "likes": 44,
     "comentarios": 1,
-    "visualizaciones": 959,
+    "visualizaciones": 995,
     "compartidos": 6,
-    "guardados": 20,
-    "alcance": 786,
-    "visionado_ms": 24869,
+    "guardados": 22,
+    "alcance": 813,
+    "visionado_ms": 24846,
     "comparacion": {
      "modo": "total",
-     "veces": 3.04,
+     "veces": 3.16,
      "habitual": 315,
      "videos": 9
     }
@@ -83,17 +83,17 @@
     1366,
     129,
     1249,
-    959
+    995
    ],
-   "leido": "2026-12-30T12:33:18Z"
+   "leido": "2026-12-30T13:27:50Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 9,
+   "seguidores": 10,
    "ganados": {
-    "hoy": 1,
+    "hoy": 2,
     "semana": null
    },
    "falta": null,
@@ -116,7 +116,7 @@
     17,
     119
    ],
-   "leido": "2026-12-30T12:33:18Z"
+   "leido": "2026-12-30T13:27:50Z"
   },
   {
    "clave": "pachangol",
@@ -134,14 +134,14 @@
     "fecha": "2026-12-29T19:41:38Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 15,
+    "visualizaciones": 17,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 8,
-    "visionado_ms": 3639,
+    "alcance": 9,
+    "visionado_ms": 4347,
     "comparacion": {
      "modo": "total",
-     "veces": 0.16,
+     "veces": 0.18,
      "habitual": 96,
      "videos": 9
     }
@@ -157,9 +157,9 @@
     121,
     13,
     12,
-    15
+    17
    ],
-   "leido": "2026-12-30T12:33:18Z"
+   "leido": "2026-12-30T13:27:50Z"
   }
  ]
 }
