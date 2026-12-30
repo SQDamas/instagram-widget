@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:28:01Z",
+ "actualizado": "2026-12-30T22:27:43Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -20,8 +20,8 @@
     "visualizaciones": 117,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 105,
-    "visionado_ms": 6387,
+    "alcance": 106,
+    "visionado_ms": 6334,
     "comparacion": {
      "modo": "total",
      "veces": 0.48,
@@ -42,7 +42,7 @@
     221,
     117
    ],
-   "leido": "2026-12-30T21:28:01Z"
+   "leido": "2026-12-30T22:27:43Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
     "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
     "fecha": "2026-12-30T19:15:09Z",
-    "likes": 5,
+    "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 130,
+    "visualizaciones": 139,
     "compartidos": 10,
     "guardados": 2,
-    "alcance": 107,
-    "visionado_ms": 19617,
+    "alcance": 114,
+    "visionado_ms": 19394,
     "comparacion": {
      "modo": "total",
-     "veces": 0.21,
+     "veces": 0.22,
      "habitual": 625,
      "videos": 9
     }
@@ -82,10 +82,10 @@
     1366,
     129,
     1252,
-    1112,
-    130
+    1115,
+    139
    ],
-   "leido": "2026-12-30T21:28:01Z"
+   "leido": "2026-12-30T22:27:43Z"
   },
   {
    "clave": "nieve",
@@ -103,14 +103,14 @@
     "fecha": "2026-12-30T17:09:00Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 1,
+    "visualizaciones": 2,
     "compartidos": 0,
     "guardados": 0,
     "alcance": 1,
     "visionado_ms": 3568,
     "comparacion": {
      "modo": "total",
-     "veces": 0.01,
+     "veces": 0.02,
      "habitual": 122,
      "videos": 3
     }
@@ -120,9 +120,9 @@
     125,
     17,
     120,
-    1
+    2
    ],
-   "leido": "2026-12-30T21:28:01Z"
+   "leido": "2026-12-30T22:27:43Z"
   },
   {
    "clave": "pachangol",
@@ -140,14 +140,14 @@
     "fecha": "2026-12-30T19:41:53Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 6,
+    "visualizaciones": 10,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 2,
-    "visionado_ms": 6491,
+    "alcance": 6,
+    "visionado_ms": 3527,
     "comparacion": {
      "modo": "total",
-     "veces": 0.15,
+     "veces": 0.26,
      "habitual": 39,
      "videos": 9
     }
@@ -163,9 +163,9 @@
     13,
     12,
     20,
-    6
+    10
    ],
-   "leido": "2026-12-30T21:28:01Z"
+   "leido": "2026-12-30T22:27:43Z"
   }
  ]
 }
