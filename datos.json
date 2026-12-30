@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:27:25Z",
+ "actualizado": "2026-12-30T18:31:23Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -12,25 +12,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "¿Nariz seca, perro enfermo? No funciona así.",
-    "enlace": "https://www.instagram.com/reel/DhitBEmhG95/",
-    "fecha": "2026-12-29T18:18:45Z",
-    "likes": 9,
+    "titulo": "¿Tu perro se acaba la comida en segundos? Comer tan rápido tiene sus riesgos.",
+    "enlace": "https://www.instagram.com/reel/DhlRxdOJvX0/",
+    "fecha": "2026-12-30T18:18:22Z",
+    "likes": 1,
     "comentarios": 0,
-    "visualizaciones": 221,
+    "visualizaciones": 1,
     "compartidos": 0,
-    "guardados": 2,
-    "alcance": 196,
-    "visionado_ms": 8426,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "total",
-     "veces": 0.77,
-     "habitual": 286,
+     "veces": 0.0,
+     "habitual": 242,
      "videos": 9
     }
    },
    "ultimos": [
-    1251,
     156,
     286,
     1276,
@@ -40,9 +39,10 @@
     152,
     140,
     138,
-    221
+    221,
+    1
    ],
-   "leido": "2026-12-30T17:27:25Z"
+   "leido": "2026-12-30T18:31:23Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 50,
+    "likes": 51,
     "comentarios": 1,
-    "visualizaciones": 1092,
+    "visualizaciones": 1100,
     "compartidos": 7,
-    "guardados": 25,
-    "alcance": 915,
-    "visionado_ms": 24575,
+    "guardados": 26,
+    "alcance": 920,
+    "visionado_ms": 24522,
     "comparacion": {
      "modo": "total",
-     "veces": 3.47,
+     "veces": 3.49,
      "habitual": 315,
      "videos": 9
     }
@@ -83,17 +83,17 @@
     1366,
     129,
     1249,
-    1092
+    1100
    ],
-   "leido": "2026-12-30T17:27:25Z"
+   "leido": "2026-12-30T18:31:23Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 9,
+   "seguidores": 10,
    "ganados": {
-    "hoy": 1,
+    "hoy": 2,
     "semana": null
    },
    "falta": null,
@@ -122,7 +122,7 @@
     120,
     0
    ],
-   "leido": "2026-12-30T17:27:25Z"
+   "leido": "2026-12-30T18:31:23Z"
   },
   {
    "clave": "pachangol",
@@ -165,7 +165,7 @@
     12,
     17
    ],
-   "leido": "2026-12-30T17:27:25Z"
+   "leido": "2026-12-30T18:31:23Z"
   }
  ]
 }
