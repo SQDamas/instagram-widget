@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:29:09Z",
+ "actualizado": "2026-12-30T15:28:26Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 215,
+    "visualizaciones": 217,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 190,
-    "visionado_ms": 8623,
+    "alcance": 193,
+    "visionado_ms": 8506,
     "comparacion": {
      "modo": "total",
-     "veces": 0.75,
+     "veces": 0.76,
      "habitual": 286,
      "videos": 9
     }
@@ -40,17 +40,17 @@
     152,
     140,
     138,
-    215
+    217
    ],
-   "leido": "2026-12-30T14:29:09Z"
+   "leido": "2026-12-30T15:28:26Z"
   },
   {
    "clave": "argos",
    "nombre": "Argos",
    "usuario": "elultimoojodeargos",
-   "seguidores": 98,
+   "seguidores": 101,
    "ganados": {
-    "hoy": 3,
+    "hoy": 6,
     "semana": null
    },
    "falta": null,
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 46,
+    "likes": 50,
     "comentarios": 1,
-    "visualizaciones": 1043,
+    "visualizaciones": 1072,
     "compartidos": 7,
-    "guardados": 22,
-    "alcance": 867,
-    "visionado_ms": 24917,
+    "guardados": 25,
+    "alcance": 895,
+    "visionado_ms": 24821,
     "comparacion": {
      "modo": "total",
-     "veces": 3.31,
+     "veces": 3.4,
      "habitual": 315,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     1366,
     129,
     1249,
-    1043
+    1072
    ],
-   "leido": "2026-12-30T14:29:09Z"
+   "leido": "2026-12-30T15:28:26Z"
   },
   {
    "clave": "nieve",
@@ -116,7 +116,7 @@
     17,
     119
    ],
-   "leido": "2026-12-30T14:29:09Z"
+   "leido": "2026-12-30T15:28:26Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     17
    ],
-   "leido": "2026-12-30T14:29:09Z"
+   "leido": "2026-12-30T15:28:26Z"
   }
  ]
 }
