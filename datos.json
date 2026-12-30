@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T04:30:48Z",
+ "actualizado": "2026-12-30T05:28:10Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 164,
+    "visualizaciones": 172,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 147,
-    "visionado_ms": 9299,
+    "alcance": 154,
+    "visionado_ms": 9168,
     "comparacion": {
      "modo": "total",
-     "veces": 0.57,
+     "veces": 0.6,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    164
+    172
    ],
-   "leido": "2026-12-30T04:30:48Z"
+   "leido": "2026-12-30T05:28:10Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 14,
+    "likes": 16,
     "comentarios": 1,
-    "visualizaciones": 427,
+    "visualizaciones": 476,
     "compartidos": 3,
-    "guardados": 9,
-    "alcance": 357,
-    "visionado_ms": 23111,
+    "guardados": 11,
+    "alcance": 391,
+    "visionado_ms": 22655,
     "comparacion": {
      "modo": "total",
-     "veces": 1.36,
+     "veces": 1.51,
      "habitual": 315,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     1366,
     129,
     1247,
-    427
+    476
    ],
-   "leido": "2026-12-30T04:30:48Z"
+   "leido": "2026-12-30T05:28:10Z"
   },
   {
    "clave": "nieve",
@@ -116,7 +116,7 @@
     17,
     118
    ],
-   "leido": "2026-12-30T04:30:48Z"
+   "leido": "2026-12-30T05:28:10Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     13
    ],
-   "leido": "2026-12-30T04:30:48Z"
+   "leido": "2026-12-30T05:28:10Z"
   }
  ]
 }
