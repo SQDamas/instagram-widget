@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T03:31:14Z",
+ "actualizado": "2026-12-30T04:30:48Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Nariz seca, perro enfermo? No funciona así.",
     "enlace": "https://www.instagram.com/reel/DhitBEmhG95/",
     "fecha": "2026-12-29T18:18:45Z",
-    "likes": 7,
+    "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 156,
+    "visualizaciones": 164,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 141,
-    "visionado_ms": 9018,
+    "alcance": 147,
+    "visionado_ms": 9299,
     "comparacion": {
      "modo": "total",
-     "veces": 0.55,
+     "veces": 0.57,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    156
+    164
    ],
-   "leido": "2026-12-30T03:31:14Z"
+   "leido": "2026-12-30T04:30:48Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 13,
+    "likes": 14,
     "comentarios": 1,
-    "visualizaciones": 387,
+    "visualizaciones": 427,
     "compartidos": 3,
     "guardados": 9,
-    "alcance": 319,
-    "visionado_ms": 22736,
+    "alcance": 357,
+    "visionado_ms": 23111,
     "comparacion": {
      "modo": "total",
-     "veces": 1.23,
+     "veces": 1.36,
      "habitual": 315,
      "videos": 9
     }
@@ -82,10 +82,10 @@
     49,
     1366,
     129,
-    1245,
-    387
+    1247,
+    427
    ],
-   "leido": "2026-12-30T03:31:14Z"
+   "leido": "2026-12-30T04:30:48Z"
   },
   {
    "clave": "nieve",
@@ -116,7 +116,7 @@
     17,
     118
    ],
-   "leido": "2026-12-30T03:31:14Z"
+   "leido": "2026-12-30T04:30:48Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     13
    ],
-   "leido": "2026-12-30T03:31:14Z"
+   "leido": "2026-12-30T04:30:48Z"
   }
  ]
 }
