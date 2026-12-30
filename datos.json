@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:27:22Z",
+ "actualizado": "2026-12-30T20:27:48Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-30T18:18:22Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 108,
+    "visualizaciones": 115,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 70,
-    "visionado_ms": 5818,
+    "alcance": 104,
+    "visionado_ms": 6428,
     "comparacion": {
      "modo": "total",
-     "veces": 0.45,
+     "veces": 0.48,
      "habitual": 242,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     140,
     138,
     221,
-    108
+    115
    ],
-   "leido": "2026-12-30T19:27:22Z"
+   "leido": "2026-12-30T20:27:48Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
     "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
     "fecha": "2026-12-30T19:15:09Z",
-    "likes": 0,
+    "likes": 3,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 108,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 2,
+    "alcance": 64,
+    "visionado_ms": 15874,
     "comparacion": {
      "modo": "total",
-     "veces": 0.0,
+     "veces": 0.17,
      "habitual": 625,
      "videos": 9
     }
@@ -81,11 +81,11 @@
     49,
     1366,
     129,
-    1249,
-    1107,
-    0
+    1251,
+    1108,
+    108
    ],
-   "leido": "2026-12-30T19:27:22Z"
+   "leido": "2026-12-30T20:27:48Z"
   },
   {
    "clave": "nieve",
@@ -122,7 +122,7 @@
     120,
     1
    ],
-   "leido": "2026-12-30T19:27:22Z"
+   "leido": "2026-12-30T20:27:48Z"
   },
   {
    "clave": "pachangol",
@@ -135,25 +135,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "¿Cuántos goles metiste esta temporada? Tú no te acuerdas. Pachangol, sí.",
-    "enlace": "https://www.instagram.com/reel/Dhi2gFzqxOb/",
-    "fecha": "2026-12-29T19:41:38Z",
+    "titulo": "Miércoles. Está lloviendo. Y en el grupo, la pregunta de siempre: ¿se juega?",
+    "enlace": "https://www.instagram.com/reel/DhlbUgVqnJw/",
+    "fecha": "2026-12-30T19:41:53Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 20,
+    "visualizaciones": 1,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 11,
-    "visionado_ms": 4346,
+    "alcance": 0,
+    "visionado_ms": 7602,
     "comparacion": {
      "modo": "total",
-     "veces": 0.21,
-     "habitual": 96,
+     "veces": 0.03,
+     "habitual": 39,
      "videos": 9
     }
    },
    "ultimos": [
-    124,
     28,
     116,
     122,
@@ -163,9 +162,10 @@
     121,
     13,
     12,
-    20
+    20,
+    1
    ],
-   "leido": "2026-12-30T19:27:22Z"
+   "leido": "2026-12-30T20:27:48Z"
   }
  ]
 }
