@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-30T13:27:50Z",
+ "actualizado": "2026-12-30T14:29:09Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 88,
+   "seguidores": 87,
    "ganados": {
-    "hoy": -1,
+    "hoy": -2,
     "semana": null
    },
    "falta": null,
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 213,
+    "visualizaciones": 215,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 189,
-    "visionado_ms": 8666,
+    "alcance": 190,
+    "visionado_ms": 8623,
     "comparacion": {
      "modo": "total",
-     "veces": 0.74,
+     "veces": 0.75,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    213
+    215
    ],
-   "leido": "2026-12-30T13:27:50Z"
+   "leido": "2026-12-30T14:29:09Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 44,
+    "likes": 46,
     "comentarios": 1,
-    "visualizaciones": 995,
-    "compartidos": 6,
+    "visualizaciones": 1043,
+    "compartidos": 7,
     "guardados": 22,
-    "alcance": 813,
-    "visionado_ms": 24846,
+    "alcance": 867,
+    "visionado_ms": 24917,
     "comparacion": {
      "modo": "total",
-     "veces": 3.16,
+     "veces": 3.31,
      "habitual": 315,
      "videos": 9
     }
@@ -83,17 +83,17 @@
     1366,
     129,
     1249,
-    995
+    1043
    ],
-   "leido": "2026-12-30T13:27:50Z"
+   "leido": "2026-12-30T14:29:09Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 10,
+   "seguidores": 9,
    "ganados": {
-    "hoy": 2,
+    "hoy": 1,
     "semana": null
    },
    "falta": null,
@@ -107,16 +107,16 @@
     "compartidos": 0,
     "guardados": 0,
     "alcance": 112,
-    "visionado_ms": 17496,
+    "visionado_ms": 17405,
     "comparacion": null
    },
    "ultimos": [
-    121,
+    122,
     125,
     17,
     119
    ],
-   "leido": "2026-12-30T13:27:50Z"
+   "leido": "2026-12-30T14:29:09Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     17
    ],
-   "leido": "2026-12-30T13:27:50Z"
+   "leido": "2026-12-30T14:29:09Z"
   }
  ]
 }
