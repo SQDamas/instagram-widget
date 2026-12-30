@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-30T08:30:51Z",
+ "actualizado": "2026-12-30T09:29:16Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 89,
+   "seguidores": 88,
    "ganados": {
-    "hoy": 0,
+    "hoy": -1,
     "semana": null
    },
    "falta": null,
@@ -17,14 +17,14 @@
     "fecha": "2026-12-29T18:18:45Z",
     "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 203,
+    "visualizaciones": 206,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 182,
-    "visionado_ms": 8836,
+    "alcance": 184,
+    "visionado_ms": 8844,
     "comparacion": {
      "modo": "total",
-     "veces": 0.71,
+     "veces": 0.72,
      "habitual": 286,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     152,
     140,
     138,
-    203
+    206
    ],
-   "leido": "2026-12-30T08:30:51Z"
+   "leido": "2026-12-30T09:29:16Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "La peor persona que has conocido es la favorita de alguien. Y tú también estás en historia",
     "enlace": "https://www.instagram.com/reel/DhizXdWPrRR/",
     "fecha": "2026-12-29T19:14:35Z",
-    "likes": 31,
+    "likes": 35,
     "comentarios": 1,
-    "visualizaciones": 675,
-    "compartidos": 3,
-    "guardados": 14,
-    "alcance": 526,
-    "visionado_ms": 24459,
+    "visualizaciones": 772,
+    "compartidos": 4,
+    "guardados": 15,
+    "alcance": 613,
+    "visionado_ms": 24659,
     "comparacion": {
      "modo": "total",
-     "veces": 2.14,
+     "veces": 2.45,
      "habitual": 315,
      "videos": 9
     }
@@ -83,9 +83,9 @@
     1366,
     129,
     1247,
-    675
+    772
    ],
-   "leido": "2026-12-30T08:30:51Z"
+   "leido": "2026-12-30T09:29:16Z"
   },
   {
    "clave": "nieve",
@@ -116,7 +116,7 @@
     17,
     118
    ],
-   "leido": "2026-12-30T08:30:51Z"
+   "leido": "2026-12-30T09:29:16Z"
   },
   {
    "clave": "pachangol",
@@ -159,7 +159,7 @@
     12,
     15
    ],
-   "leido": "2026-12-30T08:30:51Z"
+   "leido": "2026-12-30T09:29:16Z"
   }
  ]
 }
