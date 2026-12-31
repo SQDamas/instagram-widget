@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:27:34Z",
+ "actualizado": "2026-12-31T02:30:52Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -20,8 +20,8 @@
     "visualizaciones": 121,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 109,
-    "visionado_ms": 6218,
+    "alcance": 110,
+    "visionado_ms": 6197,
     "comparacion": {
      "modo": "total",
      "veces": 0.5,
@@ -42,15 +42,15 @@
     221,
     121
    ],
-   "leido": "2026-12-31T01:27:34Z"
+   "leido": "2026-12-31T02:30:52Z"
   },
   {
    "clave": "argos",
    "nombre": "Argos",
    "usuario": "elultimoojodeargos",
-   "seguidores": 103,
+   "seguidores": 104,
    "ganados": {
-    "hoy": 2,
+    "hoy": 3,
     "semana": null
    },
    "falta": null,
@@ -60,32 +60,32 @@
     "fecha": "2026-12-30T19:15:09Z",
     "likes": 9,
     "comentarios": 1,
-    "visualizaciones": 197,
-    "compartidos": 10,
+    "visualizaciones": 225,
+    "compartidos": 11,
     "guardados": 2,
-    "alcance": 164,
-    "visionado_ms": 22224,
+    "alcance": 181,
+    "visionado_ms": 22687,
     "comparacion": {
      "modo": "total",
-     "veces": 0.32,
+     "veces": 0.36,
      "habitual": 625,
      "videos": 9
     }
    },
    "ultimos": [
-    129,
+    130,
     309,
     1933,
-    1397,
+    1399,
     625,
     49,
     1366,
     129,
     1252,
     1118,
-    197
+    225
    ],
-   "leido": "2026-12-31T01:27:34Z"
+   "leido": "2026-12-31T02:30:52Z"
   },
   {
    "clave": "nieve",
@@ -119,10 +119,10 @@
     122,
     125,
     17,
-    120,
+    121,
     8
    ],
-   "leido": "2026-12-31T01:27:34Z"
+   "leido": "2026-12-31T02:30:52Z"
   },
   {
    "clave": "pachangol",
@@ -143,7 +143,7 @@
     "visualizaciones": 24,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 16,
+    "alcance": 17,
     "visionado_ms": 2713,
     "comparacion": {
      "modo": "total",
@@ -165,7 +165,7 @@
     20,
     24
    ],
-   "leido": "2026-12-31T01:27:34Z"
+   "leido": "2026-12-31T02:30:52Z"
   }
  ]
 }
