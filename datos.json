@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:28:36Z",
+ "actualizado": "2026-12-31T17:27:15Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -42,7 +42,7 @@
     221,
     133
    ],
-   "leido": "2026-12-31T16:28:36Z"
+   "leido": "2026-12-31T17:27:15Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2026-12-30T19:15:09Z",
     "likes": 13,
     "comentarios": 1,
-    "visualizaciones": 522,
+    "visualizaciones": 541,
     "compartidos": 14,
-    "guardados": 5,
-    "alcance": 408,
-    "visionado_ms": 22623,
+    "guardados": 6,
+    "alcance": 428,
+    "visionado_ms": 22183,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.48,
-     "habitual": 1085,
+     "veces": 0.5,
+     "habitual": 1092,
      "videos": 3
     }
    },
@@ -83,9 +83,9 @@
     129,
     1254,
     1120,
-    522
+    541
    ],
-   "leido": "2026-12-31T16:28:36Z"
+   "leido": "2026-12-31T17:27:15Z"
   },
   {
    "clave": "nieve",
@@ -98,21 +98,21 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Ejemplo inventado: una panadería que vale 100.000 € se divide en 1.000 acciones de 100 €. ",
-    "enlace": "https://www.instagram.com/reel/DhlJxRuBlGi/",
-    "fecha": "2026-12-30T17:09:00Z",
+    "titulo": "Con una inflación del 3 % anual, en 10 años los precios suben un 34,4 % y 10.000 € compran",
+    "enlace": "https://www.instagram.com/reel/Dhnuibtzii6/",
+    "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 9,
+    "visualizaciones": 0,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 9,
-    "visionado_ms": 7354,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
-     "modo": "edad",
-     "veces": 0.08,
-     "habitual": 119,
-     "videos": 3
+     "modo": "total",
+     "veces": 0.0,
+     "habitual": 122,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -120,9 +120,10 @@
     125,
     17,
     121,
-    9
+    9,
+    0
    ],
-   "leido": "2026-12-31T16:28:36Z"
+   "leido": "2026-12-31T17:27:15Z"
   },
   {
    "clave": "pachangol",
@@ -165,7 +166,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T16:28:36Z"
+   "leido": "2026-12-31T17:27:15Z"
   }
  ]
 }
