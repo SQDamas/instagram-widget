@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:30:24Z",
+ "actualizado": "2026-12-31T09:28:17Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-30T18:18:22Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 128,
+    "visualizaciones": 130,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 116,
-    "visionado_ms": 6526,
+    "alcance": 118,
+    "visionado_ms": 6468,
     "comparacion": {
      "modo": "total",
-     "veces": 0.53,
+     "veces": 0.54,
      "habitual": 242,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     140,
     138,
     221,
-    128
+    130
    ],
-   "leido": "2026-12-31T08:30:24Z"
+   "leido": "2026-12-31T09:28:17Z"
   },
   {
    "clave": "argos",
@@ -58,16 +58,16 @@
     "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
     "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
     "fecha": "2026-12-30T19:15:09Z",
-    "likes": 9,
+    "likes": 10,
     "comentarios": 1,
-    "visualizaciones": 333,
+    "visualizaciones": 352,
     "compartidos": 11,
     "guardados": 3,
-    "alcance": 271,
-    "visionado_ms": 20045,
+    "alcance": 285,
+    "visionado_ms": 20426,
     "comparacion": {
      "modo": "total",
-     "veces": 0.53,
+     "veces": 0.56,
      "habitual": 625,
      "videos": 9
     }
@@ -83,17 +83,17 @@
     129,
     1254,
     1118,
-    333
+    352
    ],
-   "leido": "2026-12-31T08:30:24Z"
+   "leido": "2026-12-31T09:28:17Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 10,
+   "seguidores": 11,
    "ganados": {
-    "hoy": 0,
+    "hoy": 1,
     "semana": null
    },
    "falta": null,
@@ -122,7 +122,7 @@
     121,
     9
    ],
-   "leido": "2026-12-31T08:30:24Z"
+   "leido": "2026-12-31T09:28:17Z"
   },
   {
    "clave": "pachangol",
@@ -165,7 +165,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T08:30:24Z"
+   "leido": "2026-12-31T09:28:17Z"
   }
  ]
 }
