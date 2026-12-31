@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:32:42Z",
+ "actualizado": "2026-12-31T13:27:54Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -23,10 +23,10 @@
     "alcance": 121,
     "visionado_ms": 6687,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.55,
-     "habitual": 242,
-     "videos": 9
+     "modo": "edad",
+     "veces": 0.97,
+     "habitual": 137,
+     "videos": 3
     }
    },
    "ultimos": [
@@ -42,7 +42,7 @@
     221,
     133
    ],
-   "leido": "2026-12-31T12:32:42Z"
+   "leido": "2026-12-31T13:27:54Z"
   },
   {
    "clave": "argos",
@@ -58,18 +58,18 @@
     "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
     "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
     "fecha": "2026-12-30T19:15:09Z",
-    "likes": 10,
+    "likes": 11,
     "comentarios": 1,
-    "visualizaciones": 416,
+    "visualizaciones": 436,
     "compartidos": 11,
     "guardados": 4,
-    "alcance": 327,
-    "visionado_ms": 22315,
+    "alcance": 346,
+    "visionado_ms": 22178,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.67,
-     "habitual": 625,
-     "videos": 9
+     "modo": "edad",
+     "veces": 0.44,
+     "habitual": 995,
+     "videos": 3
     }
    },
    "ultimos": [
@@ -83,9 +83,9 @@
     129,
     1254,
     1119,
-    416
+    436
    ],
-   "leido": "2026-12-31T12:32:42Z"
+   "leido": "2026-12-31T13:27:54Z"
   },
   {
    "clave": "nieve",
@@ -109,9 +109,9 @@
     "alcance": 9,
     "visionado_ms": 7354,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.07,
-     "habitual": 122,
+     "modo": "edad",
+     "veces": 0.08,
+     "habitual": 119,
      "videos": 3
     }
    },
@@ -122,7 +122,7 @@
     121,
     9
    ],
-   "leido": "2026-12-31T12:32:42Z"
+   "leido": "2026-12-31T13:27:54Z"
   },
   {
    "clave": "pachangol",
@@ -146,10 +146,10 @@
     "alcance": 17,
     "visionado_ms": 2713,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.62,
-     "habitual": 39,
-     "videos": 9
+     "modo": "edad",
+     "veces": 2.0,
+     "habitual": 12,
+     "videos": 3
     }
    },
    "ultimos": [
@@ -165,7 +165,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T12:32:42Z"
+   "leido": "2026-12-31T13:27:54Z"
   }
  ]
 }
