@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:27:37Z",
+ "actualizado": "2026-12-31T20:27:37Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,17 +15,17 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 4,
+    "likes": 5,
     "comentarios": 0,
-    "visualizaciones": 114,
+    "visualizaciones": 208,
     "compartidos": 1,
-    "guardados": 0,
-    "alcance": 85,
-    "visionado_ms": 11621,
+    "guardados": 1,
+    "alcance": 175,
+    "visionado_ms": 11130,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.05,
-     "habitual": 108,
+     "veces": 1.81,
+     "habitual": 115,
      "videos": 3
     }
    },
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    114
+    208
    ],
-   "leido": "2026-12-31T19:27:37Z"
+   "leido": "2026-12-31T20:27:37Z"
   },
   {
    "clave": "argos",
@@ -58,17 +58,17 @@
     "titulo": "Un día jugaste en la calle por última vez. Y ninguno lo sabía.",
     "enlace": "https://www.instagram.com/reel/Dhn82CHM_tw/",
     "fecha": "2026-12-31T19:13:48Z",
-    "likes": 0,
+    "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 74,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 1,
+    "alcance": 50,
+    "visionado_ms": 11350,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.0,
-     "habitual": 2,
+     "veces": 0.68,
+     "habitual": 108,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1255,
     1121,
-    618,
-    0
+    625,
+    74
    ],
-   "leido": "2026-12-31T19:27:37Z"
+   "leido": "2026-12-31T20:27:37Z"
   },
   {
    "clave": "nieve",
@@ -103,15 +103,15 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 3,
+    "visualizaciones": 4,
     "compartidos": 0,
     "guardados": 0,
     "alcance": 3,
     "visionado_ms": 6523,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.75,
-     "habitual": 4,
+     "veces": 0.8,
+     "habitual": 5,
      "videos": 3
     }
    },
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    3
+    4
    ],
-   "leido": "2026-12-31T19:27:37Z"
+   "leido": "2026-12-31T20:27:37Z"
   },
   {
    "clave": "pachangol",
@@ -136,25 +136,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Miércoles. Está lloviendo. Y en el grupo, la pregunta de siempre: ¿se juega?",
-    "enlace": "https://www.instagram.com/reel/DhlbUgVqnJw/",
-    "fecha": "2026-12-30T19:41:53Z",
+    "titulo": "Quince años discutiendo en el bar quién es mejor.",
+    "enlace": "https://www.instagram.com/reel/DhoAGLvp8Xo/",
+    "fecha": "2026-12-31T19:41:42Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 24,
+    "visualizaciones": 0,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 17,
-    "visionado_ms": 2713,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.85,
-     "habitual": 13,
+     "veces": 0.0,
+     "habitual": 1,
      "videos": 3
     }
    },
    "ultimos": [
-    28,
     116,
     122,
     96,
@@ -164,9 +163,10 @@
     13,
     14,
     21,
-    24
+    25,
+    0
    ],
-   "leido": "2026-12-31T19:27:37Z"
+   "leido": "2026-12-31T20:27:37Z"
   }
  ]
 }
