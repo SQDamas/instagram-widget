@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-31T18:29:49Z",
+ "actualizado": "2026-12-31T19:27:37Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 87,
+   "seguidores": 88,
    "ganados": {
-    "hoy": 1,
+    "hoy": 2,
     "semana": null
    },
    "falta": null,
@@ -15,18 +15,18 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 0,
+    "likes": 4,
     "comentarios": 0,
-    "visualizaciones": 0,
-    "compartidos": 0,
+    "visualizaciones": 114,
+    "compartidos": 1,
     "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "alcance": 85,
+    "visionado_ms": 11621,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.0,
-     "habitual": 243,
-     "videos": 9
+     "modo": "edad",
+     "veces": 1.05,
+     "habitual": 108,
+     "videos": 3
     }
    },
    "ultimos": [
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    0
+    114
    ],
-   "leido": "2026-12-31T18:29:49Z"
+   "leido": "2026-12-31T19:27:37Z"
   },
   {
    "clave": "argos",
@@ -55,25 +55,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
-    "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
-    "fecha": "2026-12-30T19:15:09Z",
-    "likes": 13,
-    "comentarios": 2,
-    "visualizaciones": 574,
-    "compartidos": 14,
-    "guardados": 7,
-    "alcance": 441,
-    "visionado_ms": 23438,
+    "titulo": "Un día jugaste en la calle por última vez. Y ninguno lo sabía.",
+    "enlace": "https://www.instagram.com/reel/Dhn82CHM_tw/",
+    "fecha": "2026-12-31T19:13:48Z",
+    "likes": 0,
+    "comentarios": 0,
+    "visualizaciones": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.52,
-     "habitual": 1100,
+     "veces": 0.0,
+     "habitual": 2,
      "videos": 3
     }
    },
    "ultimos": [
-    130,
     310,
     1934,
     1400,
@@ -81,11 +80,12 @@
     49,
     1366,
     129,
-    1254,
-    1120,
-    574
+    1255,
+    1121,
+    618,
+    0
    ],
-   "leido": "2026-12-31T18:29:49Z"
+   "leido": "2026-12-31T19:27:37Z"
   },
   {
    "clave": "nieve",
@@ -107,11 +107,11 @@
     "compartidos": 0,
     "guardados": 0,
     "alcance": 3,
-    "visionado_ms": 2193,
+    "visionado_ms": 6523,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.0,
-     "habitual": 3,
+     "veces": 0.75,
+     "habitual": 4,
      "videos": 3
     }
    },
@@ -123,7 +123,7 @@
     9,
     3
    ],
-   "leido": "2026-12-31T18:29:49Z"
+   "leido": "2026-12-31T19:27:37Z"
   },
   {
    "clave": "pachangol",
@@ -166,7 +166,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T18:29:49Z"
+   "leido": "2026-12-31T19:27:37Z"
   }
  ]
 }
