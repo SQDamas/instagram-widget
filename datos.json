@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T20:27:37Z",
+ "actualizado": "2026-12-31T21:27:16Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,17 +15,17 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 5,
+    "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 208,
+    "visualizaciones": 266,
     "compartidos": 1,
     "guardados": 1,
-    "alcance": 175,
-    "visionado_ms": 11130,
+    "alcance": 218,
+    "visionado_ms": 11873,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.81,
-     "habitual": 115,
+     "veces": 2.27,
+     "habitual": 117,
      "videos": 3
     }
    },
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    208
+    266
    ],
-   "leido": "2026-12-31T20:27:37Z"
+   "leido": "2026-12-31T21:27:16Z"
   },
   {
    "clave": "argos",
@@ -58,17 +58,17 @@
     "titulo": "Un día jugaste en la calle por última vez. Y ninguno lo sabía.",
     "enlace": "https://www.instagram.com/reel/Dhn82CHM_tw/",
     "fecha": "2026-12-31T19:13:48Z",
-    "likes": 6,
+    "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 74,
+    "visualizaciones": 110,
     "compartidos": 0,
-    "guardados": 1,
-    "alcance": 50,
-    "visionado_ms": 11350,
+    "guardados": 3,
+    "alcance": 101,
+    "visionado_ms": 11744,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.68,
-     "habitual": 108,
+     "veces": 0.85,
+     "habitual": 130,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1255,
     1121,
-    625,
-    74
+    635,
+    110
    ],
-   "leido": "2026-12-31T20:27:37Z"
+   "leido": "2026-12-31T21:27:16Z"
   },
   {
    "clave": "nieve",
@@ -103,15 +103,15 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 4,
+    "visualizaciones": 5,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 3,
-    "visionado_ms": 6523,
+    "alcance": 4,
+    "visionado_ms": 7301,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.8,
-     "habitual": 5,
+     "veces": 0.83,
+     "habitual": 6,
      "videos": 3
     }
    },
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    4
+    5
    ],
-   "leido": "2026-12-31T20:27:37Z"
+   "leido": "2026-12-31T21:27:16Z"
   },
   {
    "clave": "pachangol",
@@ -141,15 +141,15 @@
     "fecha": "2026-12-31T19:41:42Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 9,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "alcance": 3,
+    "visionado_ms": 16755,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.0,
-     "habitual": 1,
+     "veces": 1.51,
+     "habitual": 6,
      "videos": 3
     }
    },
@@ -164,9 +164,9 @@
     14,
     21,
     25,
-    0
+    9
    ],
-   "leido": "2026-12-31T20:27:37Z"
+   "leido": "2026-12-31T21:27:16Z"
   }
  ]
 }
