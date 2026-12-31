@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:27:54Z",
+ "actualizado": "2026-12-31T14:28:27Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -33,7 +33,7 @@
     156,
     286,
     1276,
-    242,
+    243,
     1180,
     1142,
     152,
@@ -42,7 +42,7 @@
     221,
     133
    ],
-   "leido": "2026-12-31T13:27:54Z"
+   "leido": "2026-12-31T14:28:27Z"
   },
   {
    "clave": "argos",
@@ -58,17 +58,17 @@
     "titulo": "Una máquina hace una copia exacta de ti, con tus recuerdos. ¿Cuál de los dos eres?",
     "enlace": "https://www.instagram.com/reel/DhlYOpFBmid/",
     "fecha": "2026-12-30T19:15:09Z",
-    "likes": 11,
+    "likes": 12,
     "comentarios": 1,
-    "visualizaciones": 436,
+    "visualizaciones": 456,
     "compartidos": 11,
     "guardados": 4,
-    "alcance": 346,
-    "visionado_ms": 22178,
+    "alcance": 361,
+    "visionado_ms": 23150,
     "comparacion": {
      "modo": "edad",
      "veces": 0.44,
-     "habitual": 995,
+     "habitual": 1042,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     1366,
     129,
     1254,
-    1119,
-    436
+    1120,
+    456
    ],
-   "leido": "2026-12-31T13:27:54Z"
+   "leido": "2026-12-31T14:28:27Z"
   },
   {
    "clave": "nieve",
@@ -122,7 +122,7 @@
     121,
     9
    ],
-   "leido": "2026-12-31T13:27:54Z"
+   "leido": "2026-12-31T14:28:27Z"
   },
   {
    "clave": "pachangol",
@@ -147,8 +147,8 @@
     "visionado_ms": 2713,
     "comparacion": {
      "modo": "edad",
-     "veces": 2.0,
-     "habitual": 12,
+     "veces": 1.85,
+     "habitual": 13,
      "videos": 3
     }
    },
@@ -165,7 +165,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T13:27:54Z"
+   "leido": "2026-12-31T14:28:27Z"
   }
  ]
 }
