@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:27:11Z",
+ "actualizado": "2026-12-31T12:32:42Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2026-12-30T18:18:22Z",
     "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 131,
+    "visualizaciones": 133,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 119,
-    "visionado_ms": 6748,
+    "alcance": 121,
+    "visionado_ms": 6687,
     "comparacion": {
      "modo": "total",
-     "veces": 0.54,
+     "veces": 0.55,
      "habitual": 242,
      "videos": 9
     }
@@ -40,9 +40,9 @@
     140,
     138,
     221,
-    131
+    133
    ],
-   "leido": "2026-12-31T11:27:11Z"
+   "leido": "2026-12-31T12:32:42Z"
   },
   {
    "clave": "argos",
@@ -60,21 +60,21 @@
     "fecha": "2026-12-30T19:15:09Z",
     "likes": 10,
     "comentarios": 1,
-    "visualizaciones": 378,
+    "visualizaciones": 416,
     "compartidos": 11,
-    "guardados": 3,
-    "alcance": 299,
-    "visionado_ms": 20869,
+    "guardados": 4,
+    "alcance": 327,
+    "visionado_ms": 22315,
     "comparacion": {
      "modo": "total",
-     "veces": 0.6,
+     "veces": 0.67,
      "habitual": 625,
      "videos": 9
     }
    },
    "ultimos": [
     130,
-    309,
+    310,
     1933,
     1400,
     625,
@@ -82,18 +82,18 @@
     1366,
     129,
     1254,
-    1118,
-    378
+    1119,
+    416
    ],
-   "leido": "2026-12-31T11:27:11Z"
+   "leido": "2026-12-31T12:32:42Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 11,
+   "seguidores": 10,
    "ganados": {
-    "hoy": 1,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -122,7 +122,7 @@
     121,
     9
    ],
-   "leido": "2026-12-31T11:27:11Z"
+   "leido": "2026-12-31T12:32:42Z"
   },
   {
    "clave": "pachangol",
@@ -165,7 +165,7 @@
     21,
     24
    ],
-   "leido": "2026-12-31T11:27:11Z"
+   "leido": "2026-12-31T12:32:42Z"
   }
  ]
 }
