@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-31T22:27:20Z",
+ "actualizado": "2026-12-31T23:27:13Z",
  "cuentas": [
   {
    "clave": "trufa",
    "nombre": "Trufa",
    "usuario": "trufatraduce",
-   "seguidores": 88,
+   "seguidores": 87,
    "ganados": {
-    "hoy": 2,
+    "hoy": -1,
     "semana": null
    },
    "falta": null,
@@ -17,15 +17,15 @@
     "fecha": "2026-12-31T18:17:35Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 339,
+    "visualizaciones": 363,
     "compartidos": 1,
     "guardados": 1,
-    "alcance": 303,
-    "visionado_ms": 12417,
+    "alcance": 331,
+    "visionado_ms": 12414,
     "comparacion": {
      "modo": "edad",
-     "veces": 2.87,
-     "habitual": 118,
+     "veces": 2.95,
+     "habitual": 123,
      "videos": 3
     }
    },
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    339
+    363
    ],
-   "leido": "2026-12-31T22:27:20Z"
+   "leido": "2026-12-31T23:27:13Z"
   },
   {
    "clave": "argos",
@@ -50,7 +50,7 @@
    "usuario": "elultimoojodeargos",
    "seguidores": 105,
    "ganados": {
-    "hoy": 4,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -60,15 +60,15 @@
     "fecha": "2026-12-31T19:13:48Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 112,
+    "visualizaciones": 116,
     "compartidos": 0,
     "guardados": 3,
-    "alcance": 103,
-    "visionado_ms": 12181,
+    "alcance": 106,
+    "visionado_ms": 11979,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.54,
-     "habitual": 207,
+     "veces": 0.43,
+     "habitual": 267,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1255,
     1121,
-    637,
-    112
+    640,
+    116
    ],
-   "leido": "2026-12-31T22:27:20Z"
+   "leido": "2026-12-31T23:27:13Z"
   },
   {
    "clave": "nieve",
@@ -110,8 +110,8 @@
     "visionado_ms": 4803,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.17,
-     "habitual": 6,
+     "veces": 1.0,
+     "habitual": 7,
      "videos": 3
     }
    },
@@ -123,7 +123,7 @@
     9,
     7
    ],
-   "leido": "2026-12-31T22:27:20Z"
+   "leido": "2026-12-31T23:27:13Z"
   },
   {
    "clave": "pachangol",
@@ -141,15 +141,15 @@
     "fecha": "2026-12-31T19:41:42Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 103,
+    "visualizaciones": 112,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 51,
-    "visionado_ms": 6366,
+    "alcance": 105,
+    "visionado_ms": 4895,
     "comparacion": {
      "modo": "edad",
-     "veces": 11.44,
-     "habitual": 9,
+     "veces": 10.23,
+     "habitual": 11,
      "videos": 3
     }
    },
@@ -164,9 +164,9 @@
     14,
     21,
     27,
-    103
+    112
    ],
-   "leido": "2026-12-31T22:27:20Z"
+   "leido": "2026-12-31T23:27:13Z"
   }
  ]
 }
