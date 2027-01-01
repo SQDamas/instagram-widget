@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:27:24Z",
+ "actualizado": "2027-01-01T17:27:31Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -24,8 +24,8 @@
     "visionado_ms": 13092,
     "comparacion": {
      "modo": "edad",
-     "veces": 9.22,
-     "habitual": 136,
+     "veces": 9.18,
+     "habitual": 137,
      "videos": 4
     }
    },
@@ -42,7 +42,7 @@
     137,
     1258
    ],
-   "leido": "2027-01-01T16:27:24Z"
+   "leido": "2027-01-01T17:27:31Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2027-01-01T14:17:45Z",
     "likes": 4,
     "comentarios": 0,
-    "visualizaciones": 137,
+    "visualizaciones": 169,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 109,
-    "visionado_ms": 26851,
+    "alcance": 138,
+    "visionado_ms": 27885,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.16,
-     "habitual": 118,
+     "veces": 0.99,
+     "habitual": 171,
      "videos": 4
     }
    },
@@ -81,11 +81,11 @@
     129,
     1256,
     1123,
-    657,
-    161,
-    137
+    660,
+    171,
+    169
    ],
-   "leido": "2027-01-01T16:27:24Z"
+   "leido": "2027-01-01T17:27:31Z"
   },
   {
    "clave": "nieve",
@@ -98,20 +98,20 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Con una inflación del 3 % anual, en 10 años los precios suben un 34,4 % y 10.000 € compran",
-    "enlace": "https://www.instagram.com/reel/Dhnuibtzii6/",
-    "fecha": "2026-12-31T17:09:05Z",
+    "titulo": "Desde el 1 de enero de 2027, la jubilación ordinaria es a los 67 años, o a los 65 con 38 a",
+    "enlace": "https://www.instagram.com/reel/DhqTTUuhQN8/",
+    "fecha": "2027-01-01T17:08:55Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 21,
+    "visualizaciones": 0,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 20,
-    "visionado_ms": 3421,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.31,
-     "habitual": 68,
+     "veces": 0.0,
+     "habitual": 0,
      "videos": 4
     }
    },
@@ -121,9 +121,10 @@
     17,
     121,
     9,
-    21
+    21,
+    0
    ],
-   "leido": "2027-01-01T16:27:24Z"
+   "leido": "2027-01-01T17:27:31Z"
   },
   {
    "clave": "pachangol",
@@ -166,7 +167,7 @@
     29,
     115
    ],
-   "leido": "2027-01-01T16:27:24Z"
+   "leido": "2027-01-01T17:27:31Z"
   }
  ]
 }
