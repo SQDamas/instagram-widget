@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T03:32:33Z",
+ "actualizado": "2027-01-01T04:30:27Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,17 +15,17 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 13,
+    "likes": 19,
     "comentarios": 0,
-    "visualizaciones": 511,
+    "visualizaciones": 687,
     "compartidos": 3,
-    "guardados": 1,
-    "alcance": 459,
-    "visionado_ms": 12745,
+    "guardados": 3,
+    "alcance": 532,
+    "visionado_ms": 12505,
     "comparacion": {
      "modo": "edad",
-     "veces": 4.02,
-     "habitual": 127,
+     "veces": 5.37,
+     "habitual": 128,
      "videos": 3
     }
    },
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    511
+    687
    ],
-   "leido": "2027-01-01T03:32:33Z"
+   "leido": "2027-01-01T04:30:27Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2026-12-31T19:13:48Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 126,
+    "visualizaciones": 127,
     "compartidos": 0,
     "guardados": 3,
-    "alcance": 117,
-    "visionado_ms": 12419,
+    "alcance": 118,
+    "visionado_ms": 12649,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.32,
-     "habitual": 388,
+     "veces": 0.3,
+     "habitual": 428,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1256,
     1122,
-    645,
-    126
+    648,
+    127
    ],
-   "leido": "2027-01-01T03:32:33Z"
+   "leido": "2027-01-01T04:30:27Z"
   },
   {
    "clave": "nieve",
@@ -110,7 +110,7 @@
     "visionado_ms": 4774,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.02,
+     "veces": 1.0,
      "habitual": 11,
      "videos": 3
     }
@@ -123,7 +123,7 @@
     9,
     11
    ],
-   "leido": "2027-01-01T03:32:33Z"
+   "leido": "2027-01-01T04:30:27Z"
   },
   {
    "clave": "pachangol",
@@ -166,7 +166,7 @@
     29,
     114
    ],
-   "leido": "2027-01-01T03:32:33Z"
+   "leido": "2027-01-01T04:30:27Z"
   }
  ]
 }
