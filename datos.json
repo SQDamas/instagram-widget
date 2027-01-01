@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:27:13Z",
+ "actualizado": "2027-01-01T00:47:09Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,15 +17,15 @@
     "fecha": "2026-12-31T18:17:35Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 363,
-    "compartidos": 1,
+    "visualizaciones": 380,
+    "compartidos": 3,
     "guardados": 1,
-    "alcance": 331,
-    "visionado_ms": 12414,
+    "alcance": 346,
+    "visionado_ms": 12454,
     "comparacion": {
      "modo": "edad",
-     "veces": 2.95,
-     "habitual": 123,
+     "veces": 3.07,
+     "habitual": 124,
      "videos": 3
     }
    },
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    363
+    380
    ],
-   "leido": "2026-12-31T23:27:13Z"
+   "leido": "2027-01-01T00:47:09Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2026-12-31T19:13:48Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 116,
+    "visualizaciones": 124,
     "compartidos": 0,
     "guardados": 3,
-    "alcance": 106,
-    "visionado_ms": 11979,
+    "alcance": 113,
+    "visionado_ms": 12060,
     "comparacion": {
      "modo": "edad",
      "veces": 0.43,
-     "habitual": 267,
+     "habitual": 287,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1255,
     1121,
-    640,
-    116
+    641,
+    124
    ],
-   "leido": "2026-12-31T23:27:13Z"
+   "leido": "2027-01-01T00:47:09Z"
   },
   {
    "clave": "nieve",
@@ -103,7 +103,7 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 7,
+    "visualizaciones": 8,
     "compartidos": 0,
     "guardados": 0,
     "alcance": 7,
@@ -111,7 +111,7 @@
     "comparacion": {
      "modo": "edad",
      "veces": 1.0,
-     "habitual": 7,
+     "habitual": 8,
      "videos": 3
     }
    },
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    7
+    8
    ],
-   "leido": "2026-12-31T23:27:13Z"
+   "leido": "2027-01-01T00:47:09Z"
   },
   {
    "clave": "pachangol",
@@ -141,15 +141,15 @@
     "fecha": "2026-12-31T19:41:42Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 112,
+    "visualizaciones": 114,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 105,
-    "visionado_ms": 4895,
+    "alcance": 106,
+    "visionado_ms": 4870,
     "comparacion": {
      "modo": "edad",
-     "veces": 10.23,
-     "habitual": 11,
+     "veces": 8.77,
+     "habitual": 13,
      "videos": 3
     }
    },
@@ -163,10 +163,10 @@
     13,
     14,
     21,
-    27,
-    112
+    29,
+    114
    ],
-   "leido": "2026-12-31T23:27:13Z"
+   "leido": "2027-01-01T00:47:09Z"
   }
  ]
 }
