@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:47:09Z",
+ "actualizado": "2027-01-01T01:27:42Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 8,
+    "likes": 10,
     "comentarios": 0,
-    "visualizaciones": 380,
+    "visualizaciones": 412,
     "compartidos": 3,
     "guardados": 1,
-    "alcance": 346,
-    "visionado_ms": 12454,
+    "alcance": 366,
+    "visionado_ms": 12801,
     "comparacion": {
      "modo": "edad",
-     "veces": 3.07,
+     "veces": 3.32,
      "habitual": 124,
      "videos": 3
     }
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    380
+    412
    ],
-   "leido": "2027-01-01T00:47:09Z"
+   "leido": "2027-01-01T01:27:42Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2026-12-31T19:13:48Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 124,
+    "visualizaciones": 126,
     "compartidos": 0,
     "guardados": 3,
-    "alcance": 113,
-    "visionado_ms": 12060,
+    "alcance": 116,
+    "visionado_ms": 12403,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.43,
-     "habitual": 287,
+     "veces": 0.39,
+     "habitual": 321,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1255,
     1121,
-    641,
-    124
+    642,
+    126
    ],
-   "leido": "2027-01-01T00:47:09Z"
+   "leido": "2027-01-01T01:27:42Z"
   },
   {
    "clave": "nieve",
@@ -106,8 +106,8 @@
     "visualizaciones": 8,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 7,
-    "visionado_ms": 4803,
+    "alcance": 8,
+    "visionado_ms": 4483,
     "comparacion": {
      "modo": "edad",
      "veces": 1.0,
@@ -123,7 +123,7 @@
     9,
     8
    ],
-   "leido": "2027-01-01T00:47:09Z"
+   "leido": "2027-01-01T01:27:42Z"
   },
   {
    "clave": "pachangol",
@@ -144,8 +144,8 @@
     "visualizaciones": 114,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 106,
-    "visionado_ms": 4870,
+    "alcance": 107,
+    "visionado_ms": 4865,
     "comparacion": {
      "modo": "edad",
      "veces": 8.77,
@@ -166,7 +166,7 @@
     29,
     114
    ],
-   "leido": "2027-01-01T00:47:09Z"
+   "leido": "2027-01-01T01:27:42Z"
   }
  ]
 }
