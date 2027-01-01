@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:31:06Z",
+ "actualizado": "2027-01-01T03:32:33Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,16 +15,16 @@
     "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
     "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
     "fecha": "2026-12-31T18:17:35Z",
-    "likes": 12,
+    "likes": 13,
     "comentarios": 0,
-    "visualizaciones": 458,
+    "visualizaciones": 511,
     "compartidos": 3,
     "guardados": 1,
-    "alcance": 406,
-    "visionado_ms": 12784,
+    "alcance": 459,
+    "visionado_ms": 12745,
     "comparacion": {
      "modo": "edad",
-     "veces": 3.62,
+     "veces": 4.02,
      "habitual": 127,
      "videos": 3
     }
@@ -40,9 +40,9 @@
     138,
     221,
     135,
-    458
+    511
    ],
-   "leido": "2027-01-01T02:31:06Z"
+   "leido": "2027-01-01T03:32:33Z"
   },
   {
    "clave": "argos",
@@ -67,8 +67,8 @@
     "visionado_ms": 12419,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.36,
-     "habitual": 350,
+     "veces": 0.32,
+     "habitual": 388,
      "videos": 3
     }
    },
@@ -82,10 +82,10 @@
     129,
     1256,
     1122,
-    644,
+    645,
     126
    ],
-   "leido": "2027-01-01T02:31:06Z"
+   "leido": "2027-01-01T03:32:33Z"
   },
   {
    "clave": "nieve",
@@ -103,15 +103,15 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 10,
+    "visualizaciones": 11,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 10,
-    "visionado_ms": 5172,
+    "alcance": 11,
+    "visionado_ms": 4774,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.25,
-     "habitual": 8,
+     "veces": 1.02,
+     "habitual": 11,
      "videos": 3
     }
    },
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    10
+    11
    ],
-   "leido": "2027-01-01T02:31:06Z"
+   "leido": "2027-01-01T03:32:33Z"
   },
   {
    "clave": "pachangol",
@@ -166,7 +166,7 @@
     29,
     114
    ],
-   "leido": "2027-01-01T02:31:06Z"
+   "leido": "2027-01-01T03:32:33Z"
   }
  ]
 }
