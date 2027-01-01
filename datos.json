@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:27:31Z",
+ "actualizado": "2027-01-01T18:29:58Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -12,25 +12,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "¿Los perros ven la tele? Pues sí, y tienen sus favoritos.",
-    "enlace": "https://www.instagram.com/reel/Dhn2c0PhyID/",
-    "fecha": "2026-12-31T18:17:35Z",
-    "likes": 47,
+    "titulo": "¿Perro viejo no aprende trucos nuevos? Mentira.",
+    "enlace": "https://www.instagram.com/reel/DhqbRGxh7my/",
+    "fecha": "2027-01-01T18:17:37Z",
+    "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 1258,
-    "compartidos": 5,
-    "guardados": 5,
-    "alcance": 1122,
-    "visionado_ms": 13092,
+    "visualizaciones": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
-     "modo": "edad",
-     "veces": 9.18,
-     "habitual": 137,
-     "videos": 4
+     "modo": "total",
+     "veces": 0.0,
+     "habitual": 221,
+     "videos": 9
     }
    },
    "ultimos": [
-    286,
     1277,
     243,
     1180,
@@ -40,17 +39,18 @@
     138,
     221,
     137,
-    1258
+    1258,
+    0
    ],
-   "leido": "2027-01-01T17:27:31Z"
+   "leido": "2027-01-01T18:29:58Z"
   },
   {
    "clave": "argos",
    "nombre": "Argos",
    "usuario": "elultimoojodeargos",
-   "seguidores": 105,
+   "seguidores": 106,
    "ganados": {
-    "hoy": 0,
+    "hoy": 1,
     "semana": null
    },
    "falta": null,
@@ -58,17 +58,17 @@
     "titulo": "Te levantas a por algo, cruzas la puerta y ya no sabes a qué venías. No es la edad: es un ",
     "enlace": "https://www.instagram.com/reel/Dhp_vvRAgoc/",
     "fecha": "2027-01-01T14:17:45Z",
-    "likes": 4,
+    "likes": 7,
     "comentarios": 0,
-    "visualizaciones": 169,
+    "visualizaciones": 215,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 138,
-    "visionado_ms": 27885,
+    "alcance": 176,
+    "visionado_ms": 26272,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.99,
-     "habitual": 171,
+     "veces": 1.02,
+     "habitual": 212,
      "videos": 4
     }
    },
@@ -82,10 +82,10 @@
     1256,
     1123,
     660,
-    171,
-    169
+    186,
+    215
    ],
-   "leido": "2027-01-01T17:27:31Z"
+   "leido": "2027-01-01T18:29:58Z"
   },
   {
    "clave": "nieve",
@@ -101,17 +101,17 @@
     "titulo": "Desde el 1 de enero de 2027, la jubilación ordinaria es a los 67 años, o a los 65 con 38 a",
     "enlace": "https://www.instagram.com/reel/DhqTTUuhQN8/",
     "fecha": "2027-01-01T17:08:55Z",
-    "likes": 0,
+    "likes": 2,
     "comentarios": 0,
-    "visualizaciones": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "visualizaciones": 242,
+    "compartidos": 1,
+    "guardados": 3,
+    "alcance": 106,
+    "visionado_ms": 20464,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.0,
-     "habitual": 0,
+     "veces": 80.67,
+     "habitual": 3,
      "videos": 4
     }
    },
@@ -122,9 +122,9 @@
     121,
     9,
     21,
-    0
+    242
    ],
-   "leido": "2027-01-01T17:27:31Z"
+   "leido": "2027-01-01T18:29:58Z"
   },
   {
    "clave": "pachangol",
@@ -167,7 +167,7 @@
     29,
     115
    ],
-   "leido": "2027-01-01T17:27:31Z"
+   "leido": "2027-01-01T18:29:58Z"
   }
  ]
 }
