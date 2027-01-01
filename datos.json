@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T12:33:14Z",
+ "actualizado": "2027-01-01T13:27:16Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -24,9 +24,9 @@
     "visionado_ms": 13105,
     "comparacion": {
      "modo": "edad",
-     "veces": 9.37,
-     "habitual": 134,
-     "videos": 3
+     "veces": 9.27,
+     "habitual": 136,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -39,10 +39,10 @@
     140,
     138,
     221,
-    136,
+    137,
     1256
    ],
-   "leido": "2027-01-01T12:33:14Z"
+   "leido": "2027-01-01T13:27:16Z"
   },
   {
    "clave": "argos",
@@ -60,16 +60,16 @@
     "fecha": "2026-12-31T19:13:48Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 144,
+    "visualizaciones": 146,
     "compartidos": 0,
     "guardados": 3,
-    "alcance": 131,
-    "visionado_ms": 12332,
+    "alcance": 134,
+    "visionado_ms": 12126,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.15,
-     "habitual": 959,
-     "videos": 3
+     "veces": 0.2,
+     "habitual": 716,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -83,17 +83,17 @@
     1256,
     1123,
     655,
-    144
+    146
    ],
-   "leido": "2027-01-01T12:33:14Z"
+   "leido": "2027-01-01T13:27:16Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 9,
+   "seguidores": 10,
    "ganados": {
-    "hoy": -1,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -103,16 +103,16 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 15,
+    "visualizaciones": 17,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 14,
-    "visionado_ms": 4081,
+    "alcance": 16,
+    "visionado_ms": 3703,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.0,
-     "habitual": 15,
-     "videos": 3
+     "veces": 0.25,
+     "habitual": 67,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    15
+    17
    ],
-   "leido": "2027-01-01T12:33:14Z"
+   "leido": "2027-01-01T13:27:16Z"
   },
   {
    "clave": "pachangol",
@@ -148,9 +148,9 @@
     "visionado_ms": 4933,
     "comparacion": {
      "modo": "edad",
-     "veces": 7.67,
-     "habitual": 15,
-     "videos": 3
+     "veces": 7.94,
+     "habitual": 14,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -166,7 +166,7 @@
     29,
     115
    ],
-   "leido": "2027-01-01T12:33:14Z"
+   "leido": "2027-01-01T13:27:16Z"
   }
  ]
 }
