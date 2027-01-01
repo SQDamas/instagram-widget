@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T18:29:58Z",
+ "actualizado": "2027-01-01T19:27:05Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,18 +15,18 @@
     "titulo": "¿Perro viejo no aprende trucos nuevos? Mentira.",
     "enlace": "https://www.instagram.com/reel/DhqbRGxh7my/",
     "fecha": "2027-01-01T18:17:37Z",
-    "likes": 0,
+    "likes": 3,
     "comentarios": 0,
-    "visualizaciones": 0,
+    "visualizaciones": 108,
     "compartidos": 0,
-    "guardados": 0,
-    "alcance": 0,
-    "visionado_ms": 0,
+    "guardados": 1,
+    "alcance": 81,
+    "visionado_ms": 6496,
     "comparacion": {
-     "modo": "total",
-     "veces": 0.0,
-     "habitual": 221,
-     "videos": 9
+     "modo": "edad",
+     "veces": 0.98,
+     "habitual": 110,
+     "videos": 4
     }
    },
    "ultimos": [
@@ -40,9 +40,9 @@
     221,
     137,
     1258,
-    0
+    108
    ],
-   "leido": "2027-01-01T18:29:58Z"
+   "leido": "2027-01-01T19:27:05Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2027-01-01T14:17:45Z",
     "likes": 7,
     "comentarios": 0,
-    "visualizaciones": 215,
+    "visualizaciones": 224,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 176,
-    "visionado_ms": 26272,
+    "alcance": 185,
+    "visionado_ms": 25788,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.02,
-     "habitual": 212,
+     "veces": 1.0,
+     "habitual": 225,
      "videos": 4
     }
    },
@@ -82,18 +82,18 @@
     1256,
     1123,
     660,
-    186,
-    215
+    197,
+    224
    ],
-   "leido": "2027-01-01T18:29:58Z"
+   "leido": "2027-01-01T19:27:05Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 11,
+   "seguidores": 13,
    "ganados": {
-    "hoy": 1,
+    "hoy": 3,
     "semana": null
    },
    "falta": null,
@@ -101,16 +101,16 @@
     "titulo": "Desde el 1 de enero de 2027, la jubilación ordinaria es a los 67 años, o a los 65 con 38 a",
     "enlace": "https://www.instagram.com/reel/DhqTTUuhQN8/",
     "fecha": "2027-01-01T17:08:55Z",
-    "likes": 2,
+    "likes": 6,
     "comentarios": 0,
-    "visualizaciones": 242,
+    "visualizaciones": 584,
     "compartidos": 1,
-    "guardados": 3,
-    "alcance": 106,
-    "visionado_ms": 20464,
+    "guardados": 4,
+    "alcance": 454,
+    "visionado_ms": 24518,
     "comparacion": {
      "modo": "edad",
-     "veces": 80.67,
+     "veces": 167.11,
      "habitual": 3,
      "videos": 4
     }
@@ -122,9 +122,9 @@
     121,
     9,
     21,
-    242
+    584
    ],
-   "leido": "2027-01-01T18:29:58Z"
+   "leido": "2027-01-01T19:27:05Z"
   },
   {
    "clave": "pachangol",
@@ -149,8 +149,8 @@
     "visionado_ms": 4933,
     "comparacion": {
      "modo": "edad",
-     "veces": 7.67,
-     "habitual": 15,
+     "veces": 6.97,
+     "habitual": 16,
      "videos": 4
     }
    },
@@ -167,7 +167,7 @@
     29,
     115
    ],
-   "leido": "2027-01-01T18:29:58Z"
+   "leido": "2027-01-01T19:27:05Z"
   }
  ]
 }
