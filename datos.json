@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:27:16Z",
+ "actualizado": "2027-01-01T14:27:15Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -42,7 +42,7 @@
     137,
     1256
    ],
-   "leido": "2027-01-01T13:27:16Z"
+   "leido": "2027-01-01T14:27:15Z"
   },
   {
    "clave": "argos",
@@ -55,25 +55,24 @@
    },
    "falta": null,
    "video": {
-    "titulo": "Un día jugaste en la calle por última vez. Y ninguno lo sabía.",
-    "enlace": "https://www.instagram.com/reel/Dhn82CHM_tw/",
-    "fecha": "2026-12-31T19:13:48Z",
-    "likes": 8,
+    "titulo": "Te levantas a por algo, cruzas la puerta y ya no sabes a qué venías. No es la edad: es un ",
+    "enlace": "https://www.instagram.com/reel/Dhp_vvRAgoc/",
+    "fecha": "2027-01-01T14:17:45Z",
+    "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 146,
+    "visualizaciones": 1,
     "compartidos": 0,
-    "guardados": 3,
-    "alcance": 134,
-    "visionado_ms": 12126,
+    "guardados": 0,
+    "alcance": 0,
+    "visionado_ms": 0,
     "comparacion": {
-     "modo": "edad",
-     "veces": 0.2,
-     "habitual": 716,
-     "videos": 4
+     "modo": "total",
+     "veces": 0.0,
+     "habitual": 1190,
+     "videos": 8
     }
    },
    "ultimos": [
-    310,
     1935,
     1401,
     625,
@@ -82,18 +81,19 @@
     129,
     1256,
     1123,
-    655,
-    146
+    656,
+    146,
+    1
    ],
-   "leido": "2027-01-01T13:27:16Z"
+   "leido": "2027-01-01T14:27:15Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 10,
+   "seguidores": 11,
    "ganados": {
-    "hoy": 0,
+    "hoy": 1,
     "semana": null
    },
    "falta": null,
@@ -103,14 +103,14 @@
     "fecha": "2026-12-31T17:09:05Z",
     "likes": 0,
     "comentarios": 0,
-    "visualizaciones": 17,
+    "visualizaciones": 18,
     "compartidos": 0,
     "guardados": 0,
-    "alcance": 16,
-    "visionado_ms": 3703,
+    "alcance": 17,
+    "visionado_ms": 3574,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.25,
+     "veces": 0.27,
      "habitual": 67,
      "videos": 4
     }
@@ -121,9 +121,9 @@
     17,
     121,
     9,
-    17
+    18
    ],
-   "leido": "2027-01-01T13:27:16Z"
+   "leido": "2027-01-01T14:27:15Z"
   },
   {
    "clave": "pachangol",
@@ -148,8 +148,8 @@
     "visionado_ms": 4933,
     "comparacion": {
      "modo": "edad",
-     "veces": 7.94,
-     "habitual": 14,
+     "veces": 7.67,
+     "habitual": 15,
      "videos": 4
     }
    },
@@ -166,7 +166,7 @@
     29,
     115
    ],
-   "leido": "2027-01-01T13:27:16Z"
+   "leido": "2027-01-01T14:27:15Z"
   }
  ]
 }
