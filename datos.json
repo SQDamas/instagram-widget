@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:27:34Z",
+ "actualizado": "2027-01-02T00:40:54Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,15 +17,15 @@
     "fecha": "2027-01-01T18:17:37Z",
     "likes": 8,
     "comentarios": 0,
-    "visualizaciones": 167,
+    "visualizaciones": 174,
     "compartidos": 0,
     "guardados": 2,
-    "alcance": 152,
-    "visionado_ms": 7796,
+    "alcance": 158,
+    "visionado_ms": 7744,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.26,
-     "habitual": 133,
+     "veces": 1.28,
+     "habitual": 136,
      "videos": 4
     }
    },
@@ -40,9 +40,9 @@
     221,
     137,
     1258,
-    167
+    174
    ],
-   "leido": "2027-01-01T23:27:34Z"
+   "leido": "2027-01-02T00:40:54Z"
   },
   {
    "clave": "argos",
@@ -58,17 +58,17 @@
     "titulo": "Te levantas a por algo, cruzas la puerta y ya no sabes a qué venías. No es la edad: es un ",
     "enlace": "https://www.instagram.com/reel/Dhp_vvRAgoc/",
     "fecha": "2027-01-01T14:17:45Z",
-    "likes": 8,
+    "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 242,
+    "visualizaciones": 254,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 201,
-    "visionado_ms": 25126,
+    "alcance": 207,
+    "visionado_ms": 25562,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.7,
-     "habitual": 346,
+     "veces": 0.65,
+     "habitual": 391,
      "videos": 4
     }
    },
@@ -83,17 +83,17 @@
     1124,
     661,
     198,
-    242
+    254
    ],
-   "leido": "2027-01-01T23:27:34Z"
+   "leido": "2027-01-02T00:40:54Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 15,
+   "seguidores": 16,
    "ganados": {
-    "hoy": 0,
+    "hoy": 1,
     "semana": null
    },
    "falta": null,
@@ -103,15 +103,15 @@
     "fecha": "2027-01-01T17:08:55Z",
     "likes": 18,
     "comentarios": 0,
-    "visualizaciones": 1443,
-    "compartidos": 6,
-    "guardados": 15,
-    "alcance": 1238,
-    "visionado_ms": 28522,
+    "visualizaciones": 1461,
+    "compartidos": 7,
+    "guardados": 17,
+    "alcance": 1245,
+    "visionado_ms": 28778,
     "comparacion": {
      "modo": "edad",
-     "veces": 206.18,
-     "habitual": 7,
+     "veces": 183.49,
+     "habitual": 8,
      "videos": 4
     }
    },
@@ -122,9 +122,9 @@
     122,
     10,
     23,
-    1443
+    1461
    ],
-   "leido": "2027-01-01T23:27:34Z"
+   "leido": "2027-01-02T00:40:54Z"
   },
   {
    "clave": "pachangol",
@@ -145,12 +145,12 @@
     "visualizaciones": 122,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 110,
+    "alcance": 111,
     "visionado_ms": 3019,
     "comparacion": {
      "modo": "edad",
-     "veces": 7.39,
-     "habitual": 17,
+     "veces": 6.79,
+     "habitual": 18,
      "videos": 4
     }
    },
@@ -167,7 +167,7 @@
     116,
     122
    ],
-   "leido": "2027-01-01T23:27:34Z"
+   "leido": "2027-01-02T00:40:54Z"
   }
  ]
 }
