@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T09:27:31Z",
+ "actualizado": "2027-01-02T10:27:09Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -17,14 +17,14 @@
     "fecha": "2027-01-01T18:17:37Z",
     "likes": 20,
     "comentarios": 0,
-    "visualizaciones": 398,
+    "visualizaciones": 408,
     "compartidos": 2,
     "guardados": 7,
-    "alcance": 350,
-    "visionado_ms": 18166,
+    "alcance": 361,
+    "visionado_ms": 17839,
     "comparacion": {
      "modo": "edad",
-     "veces": 2.34,
+     "veces": 2.39,
      "habitual": 170,
      "videos": 4
     }
@@ -40,9 +40,9 @@
     221,
     137,
     1259,
-    398
+    408
    ],
-   "leido": "2027-01-02T09:27:31Z"
+   "leido": "2027-01-02T10:27:09Z"
   },
   {
    "clave": "argos",
@@ -58,17 +58,17 @@
     "titulo": "Te levantas a por algo, cruzas la puerta y ya no sabes a qué venías. No es la edad: es un ",
     "enlace": "https://www.instagram.com/reel/Dhp_vvRAgoc/",
     "fecha": "2027-01-01T14:17:45Z",
-    "likes": 10,
+    "likes": 11,
     "comentarios": 0,
-    "visualizaciones": 312,
+    "visualizaciones": 316,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 261,
-    "visionado_ms": 26693,
+    "alcance": 264,
+    "visionado_ms": 26521,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.69,
-     "habitual": 455,
+     "veces": 0.64,
+     "habitual": 494,
      "videos": 5
     }
    },
@@ -83,9 +83,9 @@
     1124,
     661,
     198,
-    312
+    316
    ],
-   "leido": "2027-01-02T09:27:31Z"
+   "leido": "2027-01-02T10:27:09Z"
   },
   {
    "clave": "nieve",
@@ -103,14 +103,14 @@
     "fecha": "2027-01-01T17:08:55Z",
     "likes": 20,
     "comentarios": 0,
-    "visualizaciones": 1551,
+    "visualizaciones": 1559,
     "compartidos": 7,
     "guardados": 17,
-    "alcance": 1303,
-    "visionado_ms": 30313,
+    "alcance": 1312,
+    "visionado_ms": 30181,
     "comparacion": {
      "modo": "edad",
-     "veces": 114.89,
+     "veces": 115.48,
      "habitual": 14,
      "videos": 4
     }
@@ -122,9 +122,9 @@
     122,
     10,
     23,
-    1551
+    1559
    ],
-   "leido": "2027-01-02T09:27:31Z"
+   "leido": "2027-01-02T10:27:09Z"
   },
   {
    "clave": "pachangol",
@@ -167,7 +167,7 @@
     119,
     123
    ],
-   "leido": "2027-01-02T09:27:31Z"
+   "leido": "2027-01-02T10:27:09Z"
   }
  ]
 }
