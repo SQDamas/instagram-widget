@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T05:27:44Z",
+ "actualizado": "2027-01-02T06:34:48Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,17 +15,17 @@
     "titulo": "¿Perro viejo no aprende trucos nuevos? Mentira.",
     "enlace": "https://www.instagram.com/reel/DhqbRGxh7my/",
     "fecha": "2027-01-01T18:17:37Z",
-    "likes": 15,
+    "likes": 17,
     "comentarios": 0,
-    "visualizaciones": 286,
-    "compartidos": 0,
+    "visualizaciones": 341,
+    "compartidos": 1,
     "guardados": 5,
-    "alcance": 237,
-    "visionado_ms": 8629,
+    "alcance": 300,
+    "visionado_ms": 12944,
     "comparacion": {
      "modo": "edad",
-     "veces": 1.91,
-     "habitual": 150,
+     "veces": 2.19,
+     "habitual": 156,
      "videos": 4
     }
    },
@@ -40,9 +40,9 @@
     221,
     137,
     1259,
-    286
+    341
    ],
-   "leido": "2027-01-02T05:27:44Z"
+   "leido": "2027-01-02T06:34:48Z"
   },
   {
    "clave": "argos",
@@ -60,32 +60,32 @@
     "fecha": "2027-01-01T14:17:45Z",
     "likes": 9,
     "comentarios": 0,
-    "visualizaciones": 277,
+    "visualizaciones": 289,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 230,
-    "visionado_ms": 26036,
+    "alcance": 238,
+    "visionado_ms": 26322,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.45,
-     "habitual": 611,
+     "veces": 0.44,
+     "habitual": 650,
      "videos": 4
     }
    },
    "ultimos": [
     1936,
-    1401,
+    1404,
     625,
     50,
     1369,
-    129,
+    130,
     1259,
     1124,
     661,
     198,
-    277
+    289
    ],
-   "leido": "2027-01-02T05:27:44Z"
+   "leido": "2027-01-02T06:34:48Z"
   },
   {
    "clave": "nieve",
@@ -103,15 +103,15 @@
     "fecha": "2027-01-01T17:08:55Z",
     "likes": 19,
     "comentarios": 0,
-    "visualizaciones": 1502,
+    "visualizaciones": 1509,
     "compartidos": 7,
     "guardados": 17,
-    "alcance": 1269,
-    "visionado_ms": 29634,
+    "alcance": 1275,
+    "visionado_ms": 29588,
     "comparacion": {
      "modo": "edad",
-     "veces": 130.78,
-     "habitual": 11,
+     "veces": 125.98,
+     "habitual": 12,
      "videos": 4
     }
    },
@@ -122,9 +122,9 @@
     122,
     10,
     23,
-    1502
+    1509
    ],
-   "leido": "2027-01-02T05:27:44Z"
+   "leido": "2027-01-02T06:34:48Z"
   },
   {
    "clave": "pachangol",
@@ -149,8 +149,8 @@
     "visionado_ms": 3005,
     "comparacion": {
      "modo": "edad",
-     "veces": 6.65,
-     "habitual": 18,
+     "veces": 6.32,
+     "habitual": 19,
      "videos": 4
     }
    },
@@ -164,10 +164,10 @@
     14,
     21,
     29,
-    116,
+    117,
     123
    ],
-   "leido": "2027-01-02T05:27:44Z"
+   "leido": "2027-01-02T06:34:48Z"
   }
  ]
 }
