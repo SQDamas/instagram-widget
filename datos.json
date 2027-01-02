@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T08:27:56Z",
+ "actualizado": "2027-01-02T09:27:31Z",
  "cuentas": [
   {
    "clave": "trufa",
@@ -15,17 +15,17 @@
     "titulo": "¿Perro viejo no aprende trucos nuevos? Mentira.",
     "enlace": "https://www.instagram.com/reel/DhqbRGxh7my/",
     "fecha": "2027-01-01T18:17:37Z",
-    "likes": 18,
+    "likes": 20,
     "comentarios": 0,
-    "visualizaciones": 371,
+    "visualizaciones": 398,
     "compartidos": 2,
-    "guardados": 5,
-    "alcance": 330,
-    "visionado_ms": 18765,
+    "guardados": 7,
+    "alcance": 350,
+    "visionado_ms": 18166,
     "comparacion": {
      "modo": "edad",
-     "veces": 2.2,
-     "habitual": 168,
+     "veces": 2.34,
+     "habitual": 170,
      "videos": 4
     }
    },
@@ -40,9 +40,9 @@
     221,
     137,
     1259,
-    371
+    398
    ],
-   "leido": "2027-01-02T08:27:56Z"
+   "leido": "2027-01-02T09:27:31Z"
   },
   {
    "clave": "argos",
@@ -60,15 +60,15 @@
     "fecha": "2027-01-01T14:17:45Z",
     "likes": 10,
     "comentarios": 0,
-    "visualizaciones": 310,
+    "visualizaciones": 312,
     "compartidos": 0,
     "guardados": 1,
-    "alcance": 258,
-    "visionado_ms": 26968,
+    "alcance": 261,
+    "visionado_ms": 26693,
     "comparacion": {
      "modo": "edad",
-     "veces": 0.71,
-     "habitual": 435,
+     "veces": 0.69,
+     "habitual": 455,
      "videos": 5
     }
    },
@@ -83,17 +83,17 @@
     1124,
     661,
     198,
-    310
+    312
    ],
-   "leido": "2027-01-02T08:27:56Z"
+   "leido": "2027-01-02T09:27:31Z"
   },
   {
    "clave": "nieve",
    "nombre": "Nieve de Omaha",
    "usuario": "lanievedeomaha",
-   "seguidores": 14,
+   "seguidores": 15,
    "ganados": {
-    "hoy": -1,
+    "hoy": 0,
     "semana": null
    },
    "falta": null,
@@ -103,14 +103,14 @@
     "fecha": "2027-01-01T17:08:55Z",
     "likes": 20,
     "comentarios": 0,
-    "visualizaciones": 1530,
+    "visualizaciones": 1551,
     "compartidos": 7,
     "guardados": 17,
-    "alcance": 1294,
-    "visionado_ms": 30343,
+    "alcance": 1303,
+    "visionado_ms": 30313,
     "comparacion": {
      "modo": "edad",
-     "veces": 113.33,
+     "veces": 114.89,
      "habitual": 14,
      "videos": 4
     }
@@ -122,9 +122,9 @@
     122,
     10,
     23,
-    1530
+    1551
    ],
-   "leido": "2027-01-02T08:27:56Z"
+   "leido": "2027-01-02T09:27:31Z"
   },
   {
    "clave": "pachangol",
@@ -167,7 +167,7 @@
     119,
     123
    ],
-   "leido": "2027-01-02T08:27:56Z"
+   "leido": "2027-01-02T09:27:31Z"
   }
  ]
 }
